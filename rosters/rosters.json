@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:57:04.688Z",
+  "updatedAt": "2026-11-28T17:36:44.652Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -53,7 +53,7 @@
               "goals": 8,
               "assists": 4,
               "points": 12,
-              "pim": 10
+              "pim": 12
             },
             {
               "id": 5077428,
@@ -86,7 +86,7 @@
               "goals": 0,
               "assists": 4,
               "points": 4,
-              "pim": 18
+              "pim": 20
             },
             {
               "id": 5077057,
@@ -95,8 +95,8 @@
               "position": "D",
               "gp": 17,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
+              "assists": 1,
+              "points": 1,
               "pim": 0
             },
             {
@@ -117,16 +117,16 @@
               "position": "F",
               "gp": 17,
               "goals": 5,
-              "assists": 4,
-              "points": 9,
-              "pim": 32
+              "assists": 6,
+              "points": 11,
+              "pim": 34
             },
             {
               "id": 5076799,
               "number": "23",
               "name": "Mickaila Kawula",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
               "assists": 5,
               "points": 7,
@@ -171,9 +171,9 @@
               "name": "Jones Davis",
               "position": "F",
               "gp": 15,
-              "goals": 7,
+              "goals": 9,
               "assists": 1,
-              "points": 8,
+              "points": 10,
               "pim": 2
             },
             {
@@ -238,8 +238,8 @@
               "position": "F",
               "gp": 18,
               "goals": 5,
-              "assists": 9,
-              "points": 14,
+              "assists": 10,
+              "points": 15,
               "pim": 2
             },
             {
@@ -841,9 +841,9 @@
               "name": "Hudson Nadeau",
               "position": "D",
               "gp": 16,
-              "goals": 4,
-              "assists": 10,
-              "points": 14,
+              "goals": 5,
+              "assists": 12,
+              "points": 17,
               "pim": 38
             },
             {
@@ -863,10 +863,10 @@
               "name": "Jaxon Horner",
               "position": "D",
               "gp": 17,
-              "goals": 9,
+              "goals": 10,
               "assists": 11,
-              "points": 20,
-              "pim": 14
+              "points": 21,
+              "pim": 18
             },
             {
               "id": 5076789,
@@ -875,8 +875,8 @@
               "position": "D",
               "gp": 18,
               "goals": 0,
-              "assists": 3,
-              "points": 3,
+              "assists": 4,
+              "points": 4,
               "pim": 8
             },
             {
@@ -886,8 +886,8 @@
               "position": "F",
               "gp": 18,
               "goals": 9,
-              "assists": 5,
-              "points": 14,
+              "assists": 7,
+              "points": 16,
               "pim": 44
             },
             {
@@ -896,9 +896,9 @@
               "name": "Brendan Dawson",
               "position": "F",
               "gp": 16,
-              "goals": 6,
+              "goals": 8,
               "assists": 7,
-              "points": 13,
+              "points": 15,
               "pim": 51
             },
             {
@@ -919,8 +919,8 @@
               "position": "D",
               "gp": 18,
               "goals": 3,
-              "assists": 6,
-              "points": 9,
+              "assists": 8,
+              "points": 11,
               "pim": 16
             },
             {
@@ -929,10 +929,10 @@
               "name": "Smith Love",
               "position": "F",
               "gp": 18,
-              "goals": 7,
-              "assists": 5,
-              "points": 12,
-              "pim": 27
+              "goals": 9,
+              "assists": 7,
+              "points": 16,
+              "pim": 29
             },
             {
               "id": 5076970,
@@ -941,8 +941,8 @@
               "position": "F",
               "gp": 18,
               "goals": 4,
-              "assists": 11,
-              "points": 15,
+              "assists": 12,
+              "points": 16,
               "pim": 31
             },
             {
@@ -962,9 +962,9 @@
               "name": "Jackson Vanner",
               "position": "F",
               "gp": 16,
-              "goals": 7,
-              "assists": 4,
-              "points": 11,
+              "goals": 8,
+              "assists": 6,
+              "points": 14,
               "pim": 6
             },
             {
@@ -974,8 +974,8 @@
               "position": "F",
               "gp": 18,
               "goals": 1,
-              "assists": 5,
-              "points": 6,
+              "assists": 6,
+              "points": 7,
               "pim": 0
             },
             {
@@ -996,8 +996,8 @@
               "position": "F",
               "gp": 18,
               "goals": 4,
-              "assists": 3,
-              "points": 7,
+              "assists": 5,
+              "points": 9,
               "pim": 8
             },
             {
@@ -1028,9 +1028,9 @@
               "name": "Christian Symonds",
               "position": "F",
               "gp": 18,
-              "goals": 1,
-              "assists": 8,
-              "points": 9,
+              "goals": 3,
+              "assists": 9,
+              "points": 12,
               "pim": 12
             }
           ]
@@ -1968,14 +1968,14 @@
         {
           "id": 398211,
           "name": "Titans Hockey Union",
-          "gp": 16,
+          "gp": 17,
           "players": [
             {
               "id": 5076805,
               "number": "7",
               "name": "Jesse Larson",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
               "assists": 10,
               "points": 12,
@@ -1986,7 +1986,7 @@
               "number": "14",
               "name": "Luke Rypien",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 3,
               "points": 3,
@@ -1997,7 +1997,7 @@
               "number": "19",
               "name": "Reid Eckersley",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 6,
               "assists": 8,
               "points": 14,
@@ -2008,7 +2008,7 @@
               "number": "20",
               "name": "Carson Bowyer",
               "position": "D",
-              "gp": 13,
+              "gp": 14,
               "goals": 0,
               "assists": 4,
               "points": 4,
@@ -2019,7 +2019,7 @@
               "number": "22",
               "name": "Nathan Lizotte",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 3,
               "points": 3,
@@ -2030,7 +2030,7 @@
               "number": "24",
               "name": "Clark Kemp",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 2,
               "assists": 4,
               "points": 6,
@@ -2041,7 +2041,7 @@
               "number": "39",
               "name": "Caleb Van Brabant",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 7,
               "assists": 8,
               "points": 15,
@@ -2052,7 +2052,7 @@
               "number": "44",
               "name": "Yuito Yamamoto",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 5,
               "assists": 5,
               "points": 10,
@@ -2063,7 +2063,7 @@
               "number": "47",
               "name": "Eli Unger",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
               "assists": 5,
               "points": 7,
@@ -2074,7 +2074,7 @@
               "number": "49",
               "name": "Amani Mirza",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
               "assists": 7,
               "points": 8,
@@ -2085,7 +2085,7 @@
               "number": "54",
               "name": "Brody Chetek",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 5,
               "assists": 8,
               "points": 13,
@@ -2096,7 +2096,7 @@
               "number": "55",
               "name": "Hunter Clare",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
               "assists": 3,
               "points": 6,
@@ -2107,7 +2107,7 @@
               "number": "75",
               "name": "Jax Russell",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -2118,7 +2118,7 @@
               "number": "78",
               "name": "Nathan Chafe",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 9,
               "assists": 4,
               "points": 13,
@@ -2129,7 +2129,7 @@
               "number": "79",
               "name": "Madden Stasiak",
               "position": "G",
-              "gp": 13,
+              "gp": 14,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -2140,7 +2140,7 @@
               "number": "82",
               "name": "Owen Cornell",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 4,
               "assists": 5,
               "points": 9,
@@ -2162,7 +2162,7 @@
               "number": "89",
               "name": "Paxton Boisvert",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 8,
               "assists": 5,
               "points": 13,
@@ -2173,7 +2173,7 @@
               "number": "92",
               "name": "Kaeson Gauthier",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -2817,10 +2817,10 @@
               "name": "Brett Gach",
               "position": "F",
               "gp": 17,
-              "goals": 10,
+              "goals": 11,
               "assists": 8,
-              "points": 18,
-              "pim": 14
+              "points": 19,
+              "pim": 16
             },
             {
               "id": 5077203,
@@ -2829,9 +2829,9 @@
               "position": "F",
               "gp": 17,
               "goals": 7,
-              "assists": 5,
-              "points": 12,
-              "pim": 4
+              "assists": 6,
+              "points": 13,
+              "pim": 6
             },
             {
               "id": 5077170,
@@ -2842,14 +2842,14 @@
               "goals": 3,
               "assists": 5,
               "points": 8,
-              "pim": 8
+              "pim": 20
             },
             {
               "id": 5077193,
               "number": "13",
               "name": "Svar Patel",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -2873,9 +2873,9 @@
               "position": "F",
               "gp": 16,
               "goals": 1,
-              "assists": 4,
-              "points": 5,
-              "pim": 4
+              "assists": 5,
+              "points": 6,
+              "pim": 6
             },
             {
               "id": 5077428,
@@ -2961,8 +2961,8 @@
               "position": "F",
               "gp": 17,
               "goals": 2,
-              "assists": 4,
-              "points": 6,
+              "assists": 5,
+              "points": 7,
               "pim": 10
             },
             {
@@ -2971,9 +2971,9 @@
               "name": "Jiri Lang",
               "position": "D",
               "gp": 16,
-              "goals": 5,
-              "assists": 4,
-              "points": 9,
+              "goals": 6,
+              "assists": 5,
+              "points": 11,
               "pim": 6
             },
             {
@@ -2996,7 +2996,7 @@
               "goals": 6,
               "assists": 4,
               "points": 10,
-              "pim": 6
+              "pim": 10
             },
             {
               "id": 5077037,
@@ -3004,9 +3004,9 @@
               "name": "Evan Barnett",
               "position": "F",
               "gp": 15,
-              "goals": 7,
+              "goals": 8,
               "assists": 6,
-              "points": 13,
+              "points": 14,
               "pim": 0
             },
             {
@@ -3029,7 +3029,7 @@
               "goals": 11,
               "assists": 6,
               "points": 17,
-              "pim": 6
+              "pim": 11
             },
             {
               "id": 5077343,
@@ -3051,7 +3051,7 @@
               "goals": 0,
               "assists": 1,
               "points": 1,
-              "pim": 2
+              "pim": 4
             },
             {
               "id": 5077156,
@@ -3082,8 +3082,8 @@
               "position": "F",
               "gp": 17,
               "goals": 2,
-              "assists": 3,
-              "points": 5,
+              "assists": 4,
+              "points": 6,
               "pim": 0
             },
             {
@@ -3125,9 +3125,9 @@
               "name": "Eli Farwell",
               "position": "F",
               "gp": 16,
-              "goals": 4,
-              "assists": 5,
-              "points": 9,
+              "goals": 5,
+              "assists": 6,
+              "points": 11,
               "pim": 8
             }
           ]
@@ -3666,25 +3666,25 @@
         {
           "id": 398217,
           "name": "HC Edmonton",
-          "gp": 15,
+          "gp": 16,
           "players": [
             {
               "id": 5422453,
               "number": "",
               "name": "Tyson Tietz (AP)",
               "position": "",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
-              "pim": 0
+              "pim": 2
             },
             {
               "id": 5076987,
               "number": "1",
               "name": "Jayden Gardner",
               "position": "G",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -3695,7 +3695,7 @@
               "number": "4",
               "name": "Zachary Samchuk",
               "position": "D",
-              "gp": 11,
+              "gp": 12,
               "goals": 0,
               "assists": 3,
               "points": 3,
@@ -3706,7 +3706,7 @@
               "number": "7",
               "name": "Fionn Finley",
               "position": "D",
-              "gp": 14,
+              "gp": 15,
               "goals": 0,
               "assists": 4,
               "points": 4,
@@ -3728,11 +3728,11 @@
               "number": "8",
               "name": "Jett Holcomb",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 9,
               "assists": 11,
               "points": 20,
-              "pim": 6
+              "pim": 16
             },
             {
               "id": 5076852,
@@ -3750,11 +3750,11 @@
               "number": "9",
               "name": "Miller Bakker",
               "position": "D",
-              "gp": 6,
+              "gp": 7,
               "goals": 0,
               "assists": 0,
               "points": 0,
-              "pim": 4
+              "pim": 8
             },
             {
               "id": 5077008,
@@ -3772,29 +3772,29 @@
               "number": "10",
               "name": "Trystan Tse",
               "position": "D",
-              "gp": 14,
+              "gp": 15,
               "goals": 4,
               "assists": 2,
               "points": 6,
-              "pim": 8
+              "pim": 10
             },
             {
               "id": 5077221,
               "number": "11",
               "name": "Carson Rocque",
               "position": "F",
-              "gp": 11,
+              "gp": 12,
               "goals": 2,
               "assists": 6,
               "points": 8,
-              "pim": 62
+              "pim": 64
             },
             {
               "id": 5076796,
               "number": "13",
               "name": "Bentley Homstol",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 4,
               "assists": 5,
               "points": 9,
@@ -3849,11 +3849,11 @@
               "number": "18",
               "name": "Jack Kemila",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 4,
               "assists": 4,
               "points": 8,
-              "pim": 10
+              "pim": 14
             },
             {
               "id": 5077067,
@@ -3871,11 +3871,11 @@
               "number": "19",
               "name": "Carmine Chanak",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 4,
               "assists": 7,
               "points": 11,
-              "pim": 4
+              "pim": 6
             },
             {
               "id": 5076970,
@@ -3893,7 +3893,7 @@
               "number": "23",
               "name": "Ryker Domingues",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 3,
               "assists": 3,
               "points": 6,
@@ -3915,7 +3915,7 @@
               "number": "31",
               "name": "Kolt Elanik",
               "position": "G",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -3937,18 +3937,18 @@
               "number": "58",
               "name": "Logan Ko",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 3,
               "assists": 10,
               "points": 13,
-              "pim": 10
+              "pim": 12
             },
             {
               "id": 5195159,
               "number": "77",
               "name": "Jakob Reid",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 1,
               "assists": 3,
               "points": 4,
@@ -5237,14 +5237,14 @@
         {
           "id": 398223,
           "name": "Titans Hockey Union",
-          "gp": 15,
+          "gp": 16,
           "players": [
             {
               "id": 5076719,
               "number": "3",
               "name": "Lincoln Allary",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
               "assists": 8,
               "points": 10,
@@ -5255,7 +5255,7 @@
               "number": "4",
               "name": "Everitt Schurman",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
               "assists": 9,
               "points": 11,
@@ -5277,7 +5277,7 @@
               "number": "8",
               "name": "Drayden Neyando",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 3,
               "assists": 2,
               "points": 5,
@@ -5288,7 +5288,7 @@
               "number": "11",
               "name": "Cristiano Lucyshyn",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 1,
               "assists": 4,
               "points": 5,
@@ -5299,7 +5299,7 @@
               "number": "12",
               "name": "Hudson Nome",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 1,
               "assists": 1,
               "points": 2,
@@ -5310,7 +5310,7 @@
               "number": "15",
               "name": "Alex Soychuk",
               "position": "D",
-              "gp": 6,
+              "gp": 7,
               "goals": 1,
               "assists": 2,
               "points": 3,
@@ -5321,7 +5321,7 @@
               "number": "21",
               "name": "Zayden Gehring",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 4,
               "points": 4,
@@ -5332,7 +5332,7 @@
               "number": "28",
               "name": "Jaxon Lal",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 5,
               "assists": 3,
               "points": 8,
@@ -5343,7 +5343,7 @@
               "number": "33",
               "name": "Riggins Tymchyshyn",
               "position": "G",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -5354,7 +5354,7 @@
               "number": "42",
               "name": "Skyler Darago",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
               "assists": 4,
               "points": 6,
@@ -5365,7 +5365,7 @@
               "number": "45",
               "name": "Crewe Sharuga",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
               "assists": 6,
               "points": 8,
@@ -5376,7 +5376,7 @@
               "number": "48",
               "name": "Cashten Knull",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 10,
               "assists": 2,
               "points": 12,
@@ -5398,7 +5398,7 @@
               "number": "55",
               "name": "Brady Trofimuk",
               "position": "G",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -5420,7 +5420,7 @@
               "number": "79",
               "name": "Grady Marshall",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 7,
               "points": 7,
@@ -5431,7 +5431,7 @@
               "number": "85",
               "name": "Clark Shute",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 2,
               "assists": 8,
               "points": 10,
@@ -5442,7 +5442,7 @@
               "number": "88",
               "name": "Connor Cox",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 6,
               "assists": 7,
               "points": 13,
@@ -5453,7 +5453,7 @@
               "number": "91",
               "name": "Jarret Jr Ward",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 10,
               "assists": 3,
               "points": 13,
@@ -5475,7 +5475,7 @@
               "number": "96",
               "name": "Mason Smith",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 7,
               "assists": 5,
               "points": 12,
@@ -5492,7 +5492,7 @@
         {
           "id": 398224,
           "name": "Bellingham HC",
-          "gp": 17,
+          "gp": 18,
           "players": [
             {
               "id": 5076922,
@@ -5510,7 +5510,7 @@
               "number": "7",
               "name": "Vincent Grieci",
               "position": "F / D",
-              "gp": 16,
+              "gp": 17,
               "goals": 6,
               "assists": 1,
               "points": 7,
@@ -5521,10 +5521,10 @@
               "number": "8",
               "name": "Beckett Lim",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 6,
-              "assists": 8,
-              "points": 14,
+              "assists": 9,
+              "points": 15,
               "pim": 2
             },
             {
@@ -5532,32 +5532,32 @@
               "number": "9",
               "name": "Ethan Bragg",
               "position": "F",
-              "gp": 15,
-              "goals": 5,
+              "gp": 16,
+              "goals": 6,
               "assists": 10,
-              "points": 15,
-              "pim": 19
+              "points": 16,
+              "pim": 21
             },
             {
               "id": 5076759,
               "number": "11",
               "name": "Jacob Tikhomirov",
               "position": "D",
-              "gp": 12,
+              "gp": 13,
               "goals": 0,
               "assists": 3,
               "points": 3,
-              "pim": 2
+              "pim": 4
             },
             {
               "id": 5077100,
               "number": "12",
               "name": "Keaton Lim",
               "position": "F",
-              "gp": 17,
-              "goals": 1,
+              "gp": 18,
+              "goals": 2,
               "assists": 2,
-              "points": 3,
+              "points": 4,
               "pim": 4
             },
             {
@@ -5565,10 +5565,10 @@
               "number": "13",
               "name": "Soren Huvane",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
-              "assists": 3,
-              "points": 4,
+              "assists": 4,
+              "points": 5,
               "pim": 0
             },
             {
@@ -5576,18 +5576,18 @@
               "number": "16",
               "name": "JR Benish",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 7,
               "assists": 8,
               "points": 15,
-              "pim": 20
+              "pim": 22
             },
             {
               "id": 5076749,
               "number": "17",
               "name": "Keegan Fitzgerald",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 4,
               "assists": 4,
               "points": 8,
@@ -5598,10 +5598,10 @@
               "number": "18",
               "name": "Sam Campion",
               "position": "F",
-              "gp": 16,
-              "goals": 4,
+              "gp": 17,
+              "goals": 5,
               "assists": 5,
-              "points": 9,
+              "points": 10,
               "pim": 14
             },
             {
@@ -5609,29 +5609,29 @@
               "number": "19",
               "name": "Mason Richardson",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 6,
               "assists": 14,
               "points": 20,
-              "pim": 8
+              "pim": 10
             },
             {
               "id": 5076755,
               "number": "21",
               "name": "Stefan Freiman",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 3,
-              "assists": 6,
-              "points": 9,
-              "pim": 14
+              "assists": 8,
+              "points": 11,
+              "pim": 16
             },
             {
               "id": 5076766,
               "number": "22",
               "name": "Colton Pereira",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -5642,21 +5642,21 @@
               "number": "23",
               "name": "Ryley Guzman",
               "position": "D",
-              "gp": 17,
-              "goals": 7,
+              "gp": 18,
+              "goals": 8,
               "assists": 13,
-              "points": 20,
-              "pim": 18
+              "points": 21,
+              "pim": 20
             },
             {
               "id": 5076742,
               "number": "24",
               "name": "Brodie Pruner",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
-              "assists": 1,
-              "points": 2,
+              "assists": 2,
+              "points": 3,
               "pim": 16
             },
             {
@@ -5664,7 +5664,7 @@
               "number": "25",
               "name": "Evan Dziadek",
               "position": "F",
-              "gp": 6,
+              "gp": 7,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -5675,7 +5675,7 @@
               "number": "27",
               "name": "Caiden Coubertier",
               "position": "F",
-              "gp": 11,
+              "gp": 12,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -5697,7 +5697,7 @@
               "number": "29",
               "name": "Gabriel Walp",
               "position": "G",
-              "gp": 10,
+              "gp": 11,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -5719,7 +5719,7 @@
               "number": "31",
               "name": "Jack Strong",
               "position": "G",
-              "gp": 13,
+              "gp": 14,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -5730,18 +5730,18 @@
               "number": "34",
               "name": "Maurin Engel",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 2,
-              "assists": 1,
-              "points": 3,
-              "pim": 17
+              "assists": 2,
+              "points": 4,
+              "pim": 19
             },
             {
               "id": 5077029,
               "number": "71",
               "name": "Blake Dziadek",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 1,
               "points": 2,
@@ -5805,8 +5805,8 @@
               "position": "D",
               "gp": 12,
               "goals": 0,
-              "assists": 4,
-              "points": 4,
+              "assists": 5,
+              "points": 5,
               "pim": 6
             },
             {
@@ -5851,7 +5851,7 @@
               "goals": 3,
               "assists": 6,
               "points": 9,
-              "pim": 33
+              "pim": 37
             },
             {
               "id": 5077088,
@@ -5892,9 +5892,9 @@
               "name": "Erik Rosvold",
               "position": "F",
               "gp": 16,
-              "goals": 0,
+              "goals": 1,
               "assists": 7,
-              "points": 7,
+              "points": 8,
               "pim": 14
             },
             {
@@ -5924,7 +5924,7 @@
               "number": "15",
               "name": "Beckam Brodeur",
               "position": "D",
-              "gp": 13,
+              "gp": 14,
               "goals": 2,
               "assists": 13,
               "points": 15,
@@ -6024,9 +6024,9 @@
               "name": "Jakub Kreml",
               "position": "F",
               "gp": 17,
-              "goals": 14,
+              "goals": 15,
               "assists": 6,
-              "points": 20,
+              "points": 21,
               "pim": 34
             },
             {
@@ -6201,8 +6201,8 @@
               "position": "F",
               "gp": 16,
               "goals": 13,
-              "assists": 4,
-              "points": 17,
+              "assists": 6,
+              "points": 19,
               "pim": 16
             },
             {
@@ -6221,7 +6221,7 @@
         {
           "id": 398226,
           "name": "Calgary Rockies",
-          "gp": 14,
+          "gp": 16,
           "players": [
             {
               "id": 5218135,
@@ -6239,7 +6239,7 @@
               "number": "4",
               "name": "Logan Grant",
               "position": "D",
-              "gp": 13,
+              "gp": 15,
               "goals": 5,
               "assists": 9,
               "points": 14,
@@ -6250,7 +6250,7 @@
               "number": "5",
               "name": "Merrick Thomson",
               "position": "D",
-              "gp": 13,
+              "gp": 15,
               "goals": 2,
               "assists": 6,
               "points": 8,
@@ -6261,21 +6261,21 @@
               "number": "7",
               "name": "Bennett Axelson",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 7,
               "assists": 4,
               "points": 11,
-              "pim": 29
+              "pim": 31
             },
             {
               "id": 5134675,
               "number": "8",
               "name": "Malik Drews",
               "position": "F",
-              "gp": 14,
-              "goals": 3,
+              "gp": 16,
+              "goals": 4,
               "assists": 3,
-              "points": 6,
+              "points": 7,
               "pim": 34
             },
             {
@@ -6283,10 +6283,10 @@
               "number": "9",
               "name": "Matias Hardy",
               "position": "D",
-              "gp": 14,
+              "gp": 16,
               "goals": 0,
-              "assists": 3,
-              "points": 3,
+              "assists": 4,
+              "points": 4,
               "pim": 4
             },
             {
@@ -6294,29 +6294,29 @@
               "number": "12",
               "name": "Campbell Hatcher",
               "position": "F",
-              "gp": 12,
-              "goals": 1,
+              "gp": 14,
+              "goals": 2,
               "assists": 2,
-              "points": 3,
-              "pim": 24
+              "points": 4,
+              "pim": 28
             },
             {
               "id": 5077370,
               "number": "13",
               "name": "Philip Jeyaraj",
               "position": "D",
-              "gp": 14,
+              "gp": 16,
               "goals": 1,
               "assists": 1,
               "points": 2,
-              "pim": 38
+              "pim": 50
             },
             {
               "id": 5077354,
               "number": "14",
               "name": "Nash Bjorndalen",
               "position": "D",
-              "gp": 13,
+              "gp": 15,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -6327,11 +6327,11 @@
               "number": "15",
               "name": "Peyten Shilton",
               "position": "F",
-              "gp": 14,
+              "gp": 16,
               "goals": 4,
-              "assists": 3,
-              "points": 7,
-              "pim": 32
+              "assists": 5,
+              "points": 9,
+              "pim": 34
             },
             {
               "id": 5077044,
@@ -6349,7 +6349,7 @@
               "number": "17",
               "name": "Chase Donnan",
               "position": "F",
-              "gp": 14,
+              "gp": 16,
               "goals": 5,
               "assists": 4,
               "points": 9,
@@ -6371,7 +6371,7 @@
               "number": "18",
               "name": "Kayble Crowchild",
               "position": "F",
-              "gp": 14,
+              "gp": 16,
               "goals": 0,
               "assists": 3,
               "points": 3,
@@ -6382,7 +6382,7 @@
               "number": "18",
               "name": "Hudson Hanley (AP)",
               "position": "F",
-              "gp": 3,
+              "gp": 5,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -6393,7 +6393,7 @@
               "number": "19",
               "name": "Rossi Bensmiller",
               "position": "",
-              "gp": 5,
+              "gp": 7,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -6415,7 +6415,7 @@
               "number": "22",
               "name": "Elliott Chan",
               "position": "F",
-              "gp": 14,
+              "gp": 16,
               "goals": 2,
               "assists": 2,
               "points": 4,
@@ -6437,7 +6437,7 @@
               "number": "29",
               "name": "Lucas Lokanc",
               "position": "G",
-              "gp": 14,
+              "gp": 16,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -6448,7 +6448,7 @@
               "number": "33",
               "name": "Brandon Konechny",
               "position": "G",
-              "gp": 14,
+              "gp": 16,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -6459,10 +6459,10 @@
               "number": "44",
               "name": "Luka Krasilowez",
               "position": "D",
-              "gp": 14,
+              "gp": 16,
               "goals": 1,
-              "assists": 1,
-              "points": 2,
+              "assists": 2,
+              "points": 3,
               "pim": 0
             },
             {
@@ -6470,10 +6470,10 @@
               "number": "51",
               "name": "Nolan Dewart",
               "position": "F",
-              "gp": 12,
+              "gp": 14,
               "goals": 0,
-              "assists": 2,
-              "points": 2,
+              "assists": 3,
+              "points": 3,
               "pim": 2
             },
             {
@@ -6481,18 +6481,18 @@
               "number": "72",
               "name": "Beckham Hill",
               "position": "F",
-              "gp": 14,
-              "goals": 6,
+              "gp": 16,
+              "goals": 7,
               "assists": 9,
-              "points": 15,
-              "pim": 8
+              "points": 16,
+              "pim": 24
             },
             {
               "id": 5208799,
               "number": "77",
               "name": "Nils Rothzén",
               "position": "F",
-              "gp": 12,
+              "gp": 14,
               "goals": 7,
               "assists": 6,
               "points": 13,
@@ -6503,7 +6503,7 @@
         {
           "id": 398227,
           "name": "Coquitlam HC",
-          "gp": 16,
+          "gp": 17,
           "players": [
             {
               "id": 5135022,
@@ -6521,7 +6521,7 @@
               "number": "1",
               "name": "Gleb Okun",
               "position": "G",
-              "gp": 5,
+              "gp": 6,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -6543,7 +6543,7 @@
               "number": "4",
               "name": "Koi Stanshall",
               "position": "D",
-              "gp": 14,
+              "gp": 15,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -6554,7 +6554,7 @@
               "number": "5",
               "name": "Oliver Deering",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 3,
               "points": 3,
@@ -6565,10 +6565,10 @@
               "number": "7",
               "name": "Dominik Udovicic",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 5,
-              "assists": 1,
-              "points": 6,
+              "assists": 2,
+              "points": 7,
               "pim": 16
             },
             {
@@ -6576,32 +6576,32 @@
               "number": "9",
               "name": "Rhys Novy (AP)",
               "position": "F",
-              "gp": 0,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
+              "gp": 1,
+              "goals": 1,
+              "assists": 1,
+              "points": 2,
+              "pim": 2
             },
             {
               "id": 5077024,
               "number": "11",
               "name": "Luca Allegretto",
               "position": "F",
-              "gp": 16,
-              "goals": 6,
+              "gp": 17,
+              "goals": 7,
               "assists": 7,
-              "points": 13,
-              "pim": 8
+              "points": 14,
+              "pim": 10
             },
             {
               "id": 5077048,
               "number": "13",
               "name": "Jaxon Robinson",
               "position": "F",
-              "gp": 16,
-              "goals": 5,
+              "gp": 17,
+              "goals": 6,
               "assists": 4,
-              "points": 9,
+              "points": 10,
               "pim": 8
             },
             {
@@ -6609,29 +6609,29 @@
               "number": "14",
               "name": "Keegan Sabo",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 2,
               "points": 2,
-              "pim": 6
+              "pim": 8
             },
             {
               "id": 5076994,
               "number": "15",
               "name": "Liam Newby",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
               "assists": 2,
               "points": 4,
-              "pim": 8
+              "pim": 10
             },
             {
               "id": 5076998,
               "number": "16",
               "name": "Noah Eade",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
               "assists": 1,
               "points": 4,
@@ -6642,7 +6642,7 @@
               "number": "17",
               "name": "Brayden Sloan",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
               "assists": 1,
               "points": 3,
@@ -6653,7 +6653,7 @@
               "number": "19",
               "name": "Ashur Livingstone",
               "position": "F",
-              "gp": 8,
+              "gp": 9,
               "goals": 2,
               "assists": 2,
               "points": 4,
@@ -6675,10 +6675,10 @@
               "number": "22",
               "name": "Keegan Hole",
               "position": "F",
-              "gp": 9,
+              "gp": 10,
               "goals": 1,
-              "assists": 2,
-              "points": 3,
+              "assists": 3,
+              "points": 4,
               "pim": 2
             },
             {
@@ -6686,7 +6686,7 @@
               "number": "24",
               "name": "Sebastian Campbell",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
               "assists": 1,
               "points": 3,
@@ -6697,7 +6697,7 @@
               "number": "27",
               "name": "Lucas Robbins",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -6708,7 +6708,7 @@
               "number": "33",
               "name": "Kieran Reilly",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -6719,7 +6719,7 @@
               "number": "35",
               "name": "Alex Dorrell",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -6741,10 +6741,10 @@
               "number": "56",
               "name": "Arjun Gill",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
-              "assists": 5,
-              "points": 5,
+              "assists": 6,
+              "points": 6,
               "pim": 20
             },
             {
@@ -6752,7 +6752,7 @@
               "number": "77",
               "name": "Brody Williams",
               "position": "F",
-              "gp": 8,
+              "gp": 9,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -6763,7 +6763,7 @@
               "number": "93",
               "name": "Tristan Sekhon",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -6805,8 +6805,8 @@
               "position": "F",
               "gp": 23,
               "goals": 6,
-              "assists": 1,
-              "points": 7,
+              "assists": 2,
+              "points": 8,
               "pim": 142
             },
             {
@@ -6840,7 +6840,7 @@
               "goals": 4,
               "assists": 7,
               "points": 11,
-              "pim": 4
+              "pim": 6
             },
             {
               "id": 5076920,
@@ -6871,9 +6871,9 @@
               "position": "",
               "gp": 14,
               "goals": 1,
-              "assists": 5,
-              "points": 6,
-              "pim": 23
+              "assists": 7,
+              "points": 8,
+              "pim": 27
             },
             {
               "id": 5077221,
@@ -6895,7 +6895,7 @@
               "goals": 6,
               "assists": 12,
               "points": 18,
-              "pim": 94
+              "pim": 96
             },
             {
               "id": 5076984,
@@ -6903,9 +6903,9 @@
               "name": "Laur An-Yochim",
               "position": "F",
               "gp": 23,
-              "goals": 13,
-              "assists": 11,
-              "points": 24,
+              "goals": 14,
+              "assists": 14,
+              "points": 28,
               "pim": 34
             },
             {
@@ -6914,9 +6914,9 @@
               "name": "Ryler White",
               "position": "F",
               "gp": 23,
-              "goals": 11,
-              "assists": 15,
-              "points": 26,
+              "goals": 13,
+              "assists": 16,
+              "points": 29,
               "pim": 16
             },
             {
@@ -6937,8 +6937,8 @@
               "position": "F",
               "gp": 12,
               "goals": 5,
-              "assists": 3,
-              "points": 8,
+              "assists": 4,
+              "points": 9,
               "pim": 2
             },
             {
@@ -6947,10 +6947,10 @@
               "name": "Jack McGean",
               "position": "F",
               "gp": 23,
-              "goals": 8,
+              "goals": 9,
               "assists": 13,
-              "points": 21,
-              "pim": 14
+              "points": 22,
+              "pim": 18
             },
             {
               "id": 5077472,
@@ -6961,7 +6961,7 @@
               "goals": 3,
               "assists": 4,
               "points": 7,
-              "pim": 49
+              "pim": 63
             },
             {
               "id": 5076952,
@@ -6970,8 +6970,8 @@
               "position": "F",
               "gp": 23,
               "goals": 13,
-              "assists": 11,
-              "points": 24,
+              "assists": 12,
+              "points": 25,
               "pim": 46
             },
             {
@@ -7024,9 +7024,9 @@
               "name": "Aidin Sadeghi",
               "position": "",
               "gp": 23,
-              "goals": 3,
-              "assists": 6,
-              "points": 9,
+              "goals": 4,
+              "assists": 8,
+              "points": 12,
               "pim": 66
             },
             {
@@ -7035,9 +7035,9 @@
               "name": "Evan Burnett",
               "position": "",
               "gp": 19,
-              "goals": 2,
+              "goals": 3,
               "assists": 4,
-              "points": 6,
+              "points": 7,
               "pim": 2
             },
             {
@@ -7056,7 +7056,7 @@
         {
           "id": 398229,
           "name": "Island HC",
-          "gp": 18,
+          "gp": 20,
           "players": [
             {
               "id": 5077474,
@@ -7085,7 +7085,7 @@
               "number": "4",
               "name": "Caleb McFadyen",
               "position": "F",
-              "gp": 14,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -7096,7 +7096,7 @@
               "number": "5",
               "name": "Wyatt Fyfe",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 12,
               "assists": 12,
               "points": 24,
@@ -7118,7 +7118,7 @@
               "number": "7",
               "name": "Casey Bukta",
               "position": "D",
-              "gp": 18,
+              "gp": 20,
               "goals": 11,
               "assists": 14,
               "points": 25,
@@ -7129,7 +7129,7 @@
               "number": "8",
               "name": "Michel Rechon-Reguet",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 4,
               "assists": 5,
               "points": 9,
@@ -7140,7 +7140,7 @@
               "number": "10",
               "name": "Maksim Kostadinov",
               "position": "D",
-              "gp": 18,
+              "gp": 20,
               "goals": 3,
               "assists": 5,
               "points": 8,
@@ -7151,7 +7151,7 @@
               "number": "11",
               "name": "Caden Sugiyama",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 8,
               "assists": 8,
               "points": 16,
@@ -7162,7 +7162,7 @@
               "number": "11",
               "name": "Everett Fitzsimmons (AP)",
               "position": "F",
-              "gp": 1,
+              "gp": 3,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -7173,7 +7173,7 @@
               "number": "15",
               "name": "Daxton Murphy",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 5,
               "assists": 4,
               "points": 9,
@@ -7184,7 +7184,7 @@
               "number": "17",
               "name": "Karsa Piros",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 7,
               "assists": 11,
               "points": 18,
@@ -7206,7 +7206,7 @@
               "number": "20",
               "name": "Harlen Andreesen (AP)",
               "position": "F",
-              "gp": 4,
+              "gp": 6,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -7217,7 +7217,7 @@
               "number": "21",
               "name": "Austin Aydon",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 1,
               "assists": 3,
               "points": 4,
@@ -7228,7 +7228,7 @@
               "number": "22",
               "name": "Gavin Robertshaw",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 7,
               "assists": 10,
               "points": 17,
@@ -7239,7 +7239,7 @@
               "number": "28",
               "name": "Logan Launay",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 1,
               "assists": 1,
               "points": 2,
@@ -7250,7 +7250,7 @@
               "number": "29",
               "name": "Bowen Seeley-Stables",
               "position": "G",
-              "gp": 17,
+              "gp": 19,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -7272,7 +7272,7 @@
               "number": "42",
               "name": "Lenny Thurston",
               "position": "D",
-              "gp": 12,
+              "gp": 14,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -7305,7 +7305,7 @@
               "number": "74",
               "name": "Nicholas Burge",
               "position": "G",
-              "gp": 14,
+              "gp": 16,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -7316,7 +7316,7 @@
               "number": "76",
               "name": "Rylan Turgeon",
               "position": "D",
-              "gp": 18,
+              "gp": 20,
               "goals": 4,
               "assists": 10,
               "points": 14,
@@ -7349,7 +7349,7 @@
               "number": "90",
               "name": "Leif Price",
               "position": "F",
-              "gp": 18,
+              "gp": 20,
               "goals": 3,
               "assists": 4,
               "points": 7,
@@ -7371,7 +7371,7 @@
               "number": "93",
               "name": "Eli Menard",
               "position": "F",
-              "gp": 17,
+              "gp": 19,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -7382,14 +7382,14 @@
         {
           "id": 398230,
           "name": "Kootenay HA",
-          "gp": 18,
+          "gp": 19,
           "players": [
             {
               "id": 5076980,
               "number": "6",
               "name": "Easton Grainger",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 0,
               "assists": 6,
               "points": 6,
@@ -7400,7 +7400,7 @@
               "number": "7",
               "name": "Zachary Auger",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 10,
               "assists": 3,
               "points": 13,
@@ -7422,7 +7422,7 @@
               "number": "12",
               "name": "Bryce Chown",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 1,
               "assists": 1,
               "points": 2,
@@ -7433,7 +7433,7 @@
               "number": "14",
               "name": "Wyatt Bischler",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 1,
               "assists": 5,
               "points": 6,
@@ -7444,7 +7444,7 @@
               "number": "17",
               "name": "Jergus Konrad",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 3,
               "assists": 10,
               "points": 13,
@@ -7455,7 +7455,7 @@
               "number": "19",
               "name": "Ryker Cuthill",
               "position": "D",
-              "gp": 13,
+              "gp": 14,
               "goals": 2,
               "assists": 5,
               "points": 7,
@@ -7466,7 +7466,7 @@
               "number": "20",
               "name": "Riley Stevens",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 1,
               "assists": 8,
               "points": 9,
@@ -7477,7 +7477,7 @@
               "number": "22",
               "name": "Lane Waugh",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 4,
               "assists": 4,
               "points": 8,
@@ -7488,7 +7488,7 @@
               "number": "25",
               "name": "Shane Weiler",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 0,
               "assists": 3,
               "points": 3,
@@ -7499,7 +7499,7 @@
               "number": "26",
               "name": "Ethan Boals",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
               "assists": 5,
               "points": 6,
@@ -7510,7 +7510,7 @@
               "number": "30",
               "name": "Ethan Pinch",
               "position": "G",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -7521,7 +7521,7 @@
               "number": "31",
               "name": "Taylor Ashmore",
               "position": "G",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -7532,7 +7532,7 @@
               "number": "37",
               "name": "Samuel Howarth",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 2,
               "points": 3,
@@ -7543,7 +7543,7 @@
               "number": "38",
               "name": "Conner Randall",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 6,
               "assists": 3,
               "points": 9,
@@ -7554,7 +7554,7 @@
               "number": "39",
               "name": "Tobias Feeney",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 2,
               "assists": 1,
               "points": 3,
@@ -7565,7 +7565,7 @@
               "number": "41",
               "name": "Jakub Bednár",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 7,
               "assists": 4,
               "points": 11,
@@ -7576,7 +7576,7 @@
               "number": "45",
               "name": "Liam Barker",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 9,
               "assists": 6,
               "points": 15,
@@ -7587,7 +7587,7 @@
               "number": "49",
               "name": "(Frankie) Jonas Park",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -7598,7 +7598,7 @@
               "number": "54",
               "name": "Wyatt Daignault",
               "position": "D",
-              "gp": 18,
+              "gp": 19,
               "goals": 1,
               "assists": 3,
               "points": 4,
@@ -7946,7 +7946,7 @@
         {
           "id": 398232,
           "name": "Lethbridge United",
-          "gp": 17,
+          "gp": 18,
           "players": [
             {
               "id": 5132543,
@@ -7964,7 +7964,7 @@
               "number": "1",
               "name": "Oliver Wickett",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -7975,29 +7975,29 @@
               "number": "2",
               "name": "Brendan Swainson",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 3,
               "assists": 2,
               "points": 5,
-              "pim": 34
+              "pim": 38
             },
             {
               "id": 5076859,
               "number": "4",
               "name": "Ryder Nault",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 4,
               "points": 5,
-              "pim": 22
+              "pim": 24
             },
             {
               "id": 5077045,
               "number": "6",
               "name": "Bril Haraga",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 4,
               "assists": 7,
               "points": 11,
@@ -8008,10 +8008,10 @@
               "number": "7",
               "name": "Riley Ducharme",
               "position": "F",
-              "gp": 17,
-              "goals": 7,
+              "gp": 18,
+              "goals": 8,
               "assists": 12,
-              "points": 19,
+              "points": 20,
               "pim": 4
             },
             {
@@ -8019,7 +8019,7 @@
               "number": "8",
               "name": "Cooper McInnis",
               "position": "F",
-              "gp": 10,
+              "gp": 11,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -8041,18 +8041,18 @@
               "number": "10",
               "name": "Jase Manalang",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 2,
               "assists": 3,
               "points": 5,
-              "pim": 16
+              "pim": 18
             },
             {
               "id": 5076847,
               "number": "11",
               "name": "Owen Kisio",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 3,
               "points": 4,
@@ -8063,7 +8063,7 @@
               "number": "12",
               "name": "Evan Brouwer",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 7,
               "assists": 2,
               "points": 9,
@@ -8074,10 +8074,10 @@
               "number": "13",
               "name": "Jordan Neufeld",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 5,
-              "assists": 8,
-              "points": 13,
+              "assists": 9,
+              "points": 14,
               "pim": 0
             },
             {
@@ -8085,18 +8085,18 @@
               "number": "14",
               "name": "Decker Knoll",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 3,
               "points": 4,
-              "pim": 12
+              "pim": 14
             },
             {
               "id": 5163017,
               "number": "15",
               "name": "Alex Gedrasik",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 1,
               "assists": 2,
               "points": 3,
@@ -8107,32 +8107,32 @@
               "number": "16",
               "name": "Nicholas Flemings",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 2,
               "assists": 2,
               "points": 4,
-              "pim": 0
+              "pim": 2
             },
             {
               "id": 5076968,
               "number": "17",
               "name": "Nolan Murphy",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
               "assists": 2,
               "points": 3,
-              "pim": 41
+              "pim": 43
             },
             {
               "id": 5094855,
               "number": "18",
               "name": "Maddox Ordway",
               "position": "F",
-              "gp": 16,
-              "goals": 1,
+              "gp": 17,
+              "goals": 2,
               "assists": 3,
-              "points": 4,
+              "points": 5,
               "pim": 2
             },
             {
@@ -8151,29 +8151,29 @@
               "number": "21",
               "name": "Charley Goss",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 5,
               "assists": 8,
               "points": 13,
-              "pim": 11
+              "pim": 13
             },
             {
               "id": 5076908,
               "number": "22",
               "name": "Brenton Eberle",
               "position": "D",
-              "gp": 14,
+              "gp": 15,
               "goals": 0,
               "assists": 2,
               "points": 2,
-              "pim": 6
+              "pim": 8
             },
             {
               "id": 5170773,
               "number": "25",
               "name": "Raphael Moser",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 4,
               "assists": 2,
               "points": 6,
@@ -8184,7 +8184,7 @@
               "number": "34",
               "name": "Bryden Tschritter",
               "position": "G",
-              "gp": 17,
+              "gp": 18,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -8195,14 +8195,14 @@
         {
           "id": 398233,
           "name": "Okanagan HC",
-          "gp": 16,
+          "gp": 17,
           "players": [
             {
               "id": 5077418,
               "number": "1",
               "name": "Sanjay Basdeo",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -8213,7 +8213,7 @@
               "number": "2",
               "name": "Gunner Williams",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
               "assists": 7,
               "points": 8,
@@ -8224,10 +8224,10 @@
               "number": "3",
               "name": "Max Heng",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
-              "assists": 12,
-              "points": 14,
+              "assists": 13,
+              "points": 15,
               "pim": 14
             },
             {
@@ -8235,11 +8235,11 @@
               "number": "4",
               "name": "Connor Steele",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
-              "assists": 2,
-              "points": 4,
-              "pim": 4
+              "assists": 3,
+              "points": 5,
+              "pim": 6
             },
             {
               "id": 5077419,
@@ -8257,10 +8257,10 @@
               "number": "7",
               "name": "Oliver LaRoy",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 4,
-              "assists": 5,
-              "points": 9,
+              "assists": 6,
+              "points": 10,
               "pim": 4
             },
             {
@@ -8268,21 +8268,21 @@
               "number": "8",
               "name": "Brady L'Henaff",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
               "assists": 3,
               "points": 5,
-              "pim": 6
+              "pim": 8
             },
             {
               "id": 5092088,
               "number": "9",
               "name": "Colton McKinley",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
-              "assists": 4,
-              "points": 5,
+              "assists": 5,
+              "points": 6,
               "pim": 4
             },
             {
@@ -8290,10 +8290,10 @@
               "number": "10",
               "name": "Hudson Mendez",
               "position": "F",
-              "gp": 16,
-              "goals": 1,
-              "assists": 7,
-              "points": 8,
+              "gp": 17,
+              "goals": 2,
+              "assists": 8,
+              "points": 10,
               "pim": 4
             },
             {
@@ -8301,11 +8301,11 @@
               "number": "11",
               "name": "Asher Simms",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
-              "assists": 1,
-              "points": 4,
-              "pim": 10
+              "assists": 2,
+              "points": 5,
+              "pim": 12
             },
             {
               "id": 5077416,
@@ -8334,10 +8334,10 @@
               "number": "13",
               "name": "Andrew Wilson",
               "position": "D",
-              "gp": 16,
-              "goals": 2,
+              "gp": 17,
+              "goals": 3,
               "assists": 1,
-              "points": 3,
+              "points": 4,
               "pim": 8
             },
             {
@@ -8345,10 +8345,10 @@
               "number": "14",
               "name": "Oliver Wilson",
               "position": "",
-              "gp": 13,
-              "goals": 11,
-              "assists": 7,
-              "points": 18,
+              "gp": 14,
+              "goals": 12,
+              "assists": 8,
+              "points": 20,
               "pim": 12
             },
             {
@@ -8356,10 +8356,10 @@
               "number": "15",
               "name": "Cobin Trimbee",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
-              "assists": 9,
-              "points": 12,
+              "assists": 10,
+              "points": 13,
               "pim": 10
             },
             {
@@ -8367,10 +8367,10 @@
               "number": "17",
               "name": "Bruin Whittle",
               "position": "F",
-              "gp": 16,
-              "goals": 10,
+              "gp": 17,
+              "goals": 11,
               "assists": 10,
-              "points": 20,
+              "points": 21,
               "pim": 20
             },
             {
@@ -8378,7 +8378,7 @@
               "number": "18",
               "name": "Elliott D'Amour",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 4,
               "points": 4,
@@ -8389,10 +8389,10 @@
               "number": "19",
               "name": "Kesler Heath",
               "position": "",
-              "gp": 9,
+              "gp": 10,
               "goals": 1,
-              "assists": 0,
-              "points": 1,
+              "assists": 1,
+              "points": 2,
               "pim": 0
             },
             {
@@ -8400,10 +8400,10 @@
               "number": "20",
               "name": "Peyton MacPhail",
               "position": "D",
-              "gp": 16,
-              "goals": 1,
+              "gp": 17,
+              "goals": 2,
               "assists": 1,
-              "points": 2,
+              "points": 3,
               "pim": 8
             },
             {
@@ -8411,10 +8411,10 @@
               "number": "21",
               "name": "Drayden Ward",
               "position": "F",
-              "gp": 16,
-              "goals": 4,
-              "assists": 2,
-              "points": 6,
+              "gp": 17,
+              "goals": 6,
+              "assists": 3,
+              "points": 9,
               "pim": 18
             },
             {
@@ -8422,7 +8422,7 @@
               "number": "30",
               "name": "Nicholas Cresswell",
               "position": "G",
-              "gp": 14,
+              "gp": 15,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -8485,9 +8485,9 @@
               "name": "Trey Langford",
               "position": "F",
               "gp": 18,
-              "goals": 6,
+              "goals": 7,
               "assists": 9,
-              "points": 15,
+              "points": 16,
               "pim": 2
             },
             {
@@ -8629,8 +8629,8 @@
               "position": "F",
               "gp": 18,
               "goals": 6,
-              "assists": 4,
-              "points": 10,
+              "assists": 5,
+              "points": 11,
               "pim": 16
             },
             {
@@ -8653,7 +8653,7 @@
               "goals": 5,
               "assists": 5,
               "points": 10,
-              "pim": 50
+              "pim": 65
             },
             {
               "id": 5076730,
@@ -8673,8 +8673,8 @@
               "position": "D",
               "gp": 18,
               "goals": 5,
-              "assists": 11,
-              "points": 16,
+              "assists": 12,
+              "points": 17,
               "pim": 8
             }
           ]
@@ -8701,9 +8701,9 @@
               "name": "Caleb Vanderwereld",
               "position": "F",
               "gp": 18,
-              "goals": 2,
+              "goals": 3,
               "assists": 2,
-              "points": 4,
+              "points": 5,
               "pim": 2
             },
             {
@@ -8712,9 +8712,9 @@
               "name": "Sebastian Quast",
               "position": "D",
               "gp": 18,
-              "goals": 6,
-              "assists": 6,
-              "points": 12,
+              "goals": 7,
+              "assists": 7,
+              "points": 14,
               "pim": 18
             },
             {
@@ -8724,9 +8724,9 @@
               "position": "D",
               "gp": 11,
               "goals": 3,
-              "assists": 6,
-              "points": 9,
-              "pim": 6
+              "assists": 7,
+              "points": 10,
+              "pim": 10
             },
             {
               "id": 5105028,
@@ -8735,8 +8735,8 @@
               "position": "D",
               "gp": 17,
               "goals": 1,
-              "assists": 1,
-              "points": 2,
+              "assists": 2,
+              "points": 3,
               "pim": 4
             },
             {
@@ -8792,7 +8792,7 @@
               "goals": 3,
               "assists": 2,
               "points": 5,
-              "pim": 14
+              "pim": 16
             },
             {
               "id": 5076926,
@@ -8803,7 +8803,7 @@
               "goals": 2,
               "assists": 4,
               "points": 6,
-              "pim": 6
+              "pim": 8
             },
             {
               "id": 5093468,
@@ -8822,9 +8822,9 @@
               "name": "Owen McFadden",
               "position": "F",
               "gp": 18,
-              "goals": 4,
+              "goals": 5,
               "assists": 10,
-              "points": 14,
+              "points": 15,
               "pim": 0
             },
             {
@@ -8911,8 +8911,8 @@
               "position": "F",
               "gp": 18,
               "goals": 5,
-              "assists": 5,
-              "points": 10,
+              "assists": 7,
+              "points": 12,
               "pim": 12
             }
           ]
@@ -8920,7 +8920,7 @@
         {
           "id": 398236,
           "name": "Wolves HC",
-          "gp": 19,
+          "gp": 21,
           "players": [
             {
               "id": 5208134,
@@ -8949,18 +8949,18 @@
               "number": "4",
               "name": "Matthew Vanak",
               "position": "D",
-              "gp": 16,
+              "gp": 18,
               "goals": 5,
-              "assists": 4,
-              "points": 9,
-              "pim": 64
+              "assists": 5,
+              "points": 10,
+              "pim": 68
             },
             {
               "id": 5076745,
               "number": "4",
               "name": "Everitt Schurman (AP)",
               "position": "F",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -8982,10 +8982,10 @@
               "number": "8",
               "name": "Alexander Lupien",
               "position": "F",
-              "gp": 19,
+              "gp": 21,
               "goals": 6,
-              "assists": 9,
-              "points": 15,
+              "assists": 10,
+              "points": 16,
               "pim": 8
             },
             {
@@ -9037,10 +9037,10 @@
               "number": "20",
               "name": "Karsen Schellenberg",
               "position": "F",
-              "gp": 19,
-              "goals": 4,
-              "assists": 10,
-              "points": 14,
+              "gp": 21,
+              "goals": 5,
+              "assists": 11,
+              "points": 16,
               "pim": 6
             },
             {
@@ -9048,21 +9048,21 @@
               "number": "22",
               "name": "Tearin McKeigue",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 10,
               "assists": 9,
               "points": 19,
-              "pim": 31
+              "pim": 33
             },
             {
               "id": 5076851,
               "number": "24",
               "name": "Aidan Steward",
               "position": "D",
-              "gp": 19,
+              "gp": 21,
               "goals": 5,
-              "assists": 6,
-              "points": 11,
+              "assists": 7,
+              "points": 12,
               "pim": 10
             },
             {
@@ -9081,7 +9081,7 @@
               "number": "37",
               "name": "Mathias Wright",
               "position": "G",
-              "gp": 18,
+              "gp": 20,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9092,7 +9092,7 @@
               "number": "44",
               "name": "Chase Blair",
               "position": "D",
-              "gp": 19,
+              "gp": 21,
               "goals": 2,
               "assists": 2,
               "points": 4,
@@ -9103,7 +9103,7 @@
               "number": "48",
               "name": "Pearson Levesque",
               "position": "F",
-              "gp": 19,
+              "gp": 21,
               "goals": 2,
               "assists": 0,
               "points": 2,
@@ -9125,7 +9125,7 @@
               "number": "50",
               "name": "Landon Strause",
               "position": "G",
-              "gp": 19,
+              "gp": 21,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -9136,21 +9136,21 @@
               "number": "53",
               "name": "Caden Perry",
               "position": "D",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
-              "pim": 0
+              "pim": 14
             },
             {
               "id": 5077411,
               "number": "57",
               "name": "Keagan St. Cyr",
               "position": "F",
-              "gp": 19,
-              "goals": 2,
+              "gp": 21,
+              "goals": 3,
               "assists": 5,
-              "points": 7,
+              "points": 8,
               "pim": 40
             },
             {
@@ -9169,7 +9169,7 @@
               "number": "73",
               "name": "Bronson Lyster",
               "position": "D",
-              "gp": 14,
+              "gp": 16,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9191,10 +9191,10 @@
               "number": "77",
               "name": "Parker Spencer",
               "position": "D",
-              "gp": 19,
-              "goals": 1,
+              "gp": 21,
+              "goals": 2,
               "assists": 7,
-              "points": 8,
+              "points": 9,
               "pim": 10
             },
             {
@@ -9213,10 +9213,10 @@
               "number": "81",
               "name": "Conor Raichel",
               "position": "F",
-              "gp": 19,
-              "goals": 3,
-              "assists": 4,
-              "points": 7,
+              "gp": 21,
+              "goals": 5,
+              "assists": 5,
+              "points": 10,
               "pim": 10
             },
             {
@@ -9235,7 +9235,7 @@
               "number": "88",
               "name": "Connor Cox (AP)",
               "position": "F",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9268,18 +9268,18 @@
               "number": "93",
               "name": "Austin Lake",
               "position": "F",
-              "gp": 19,
+              "gp": 21,
               "goals": 2,
               "assists": 1,
               "points": 3,
-              "pim": 58
+              "pim": 62
             },
             {
               "id": 5076723,
               "number": "96",
               "name": "Mason Smith (AP)",
               "position": "F",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9290,11 +9290,11 @@
               "number": "98",
               "name": "Graitrell Morin",
               "position": "F",
-              "gp": 16,
+              "gp": 18,
               "goals": 0,
               "assists": 1,
               "points": 1,
-              "pim": 8
+              "pim": 10
             }
           ]
         }
@@ -9486,10 +9486,10 @@
               "number": "3",
               "name": "Rhett Straub (AP)",
               "position": "D",
-              "gp": 6,
+              "gp": 7,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
+              "assists": 2,
+              "points": 2,
               "pim": 9
             },
             {
@@ -9508,7 +9508,7 @@
               "number": "6",
               "name": "Liam Carr",
               "position": "D",
-              "gp": 12,
+              "gp": 11,
               "goals": 1,
               "assists": 0,
               "points": 1,
@@ -9520,9 +9520,9 @@
               "name": "Simon Pallan",
               "position": "D",
               "gp": 16,
-              "goals": 5,
-              "assists": 10,
-              "points": 15,
+              "goals": 6,
+              "assists": 11,
+              "points": 17,
               "pim": 18
             },
             {
@@ -9531,9 +9531,9 @@
               "name": "Zachary Campbell (AP)",
               "position": "F",
               "gp": 1,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
+              "goals": 1,
+              "assists": 1,
+              "points": 2,
               "pim": 0
             },
             {
@@ -9563,7 +9563,7 @@
               "number": "10",
               "name": "Davin Yousph (AP)",
               "position": "D",
-              "gp": 3,
+              "gp": 4,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9576,9 +9576,9 @@
               "position": "F",
               "gp": 15,
               "goals": 4,
-              "assists": 8,
-              "points": 12,
-              "pim": 17
+              "assists": 9,
+              "points": 13,
+              "pim": 19
             },
             {
               "id": 5077074,
@@ -9598,8 +9598,8 @@
               "position": "F",
               "gp": 16,
               "goals": 2,
-              "assists": 2,
-              "points": 4,
+              "assists": 3,
+              "points": 5,
               "pim": 18
             },
             {
@@ -9608,9 +9608,9 @@
               "name": "Dane Christensen",
               "position": "F",
               "gp": 12,
-              "goals": 4,
+              "goals": 5,
               "assists": 2,
-              "points": 6,
+              "points": 7,
               "pim": 4
             },
             {
@@ -9641,9 +9641,9 @@
               "name": "Milan Liptaj (AP)",
               "position": "F",
               "gp": 8,
-              "goals": 1,
+              "goals": 2,
               "assists": 2,
-              "points": 3,
+              "points": 4,
               "pim": 2
             },
             {
@@ -9651,7 +9651,7 @@
               "number": "19",
               "name": "Nathan Hilderman (AP)",
               "position": "",
-              "gp": 1,
+              "gp": 2,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9708,8 +9708,8 @@
               "position": "F",
               "gp": 16,
               "goals": 2,
-              "assists": 8,
-              "points": 10,
+              "assists": 9,
+              "points": 11,
               "pim": 6
             },
             {
@@ -9757,6 +9757,17 @@
               "pim": 0
             },
             {
+              "id": 5077090,
+              "number": "44",
+              "name": "Jaxon Lowther",
+              "position": "F",
+              "gp": 16,
+              "goals": 4,
+              "assists": 2,
+              "points": 6,
+              "pim": 22
+            },
+            {
               "id": 5077322,
               "number": "44",
               "name": "Dominik Valta (AP)",
@@ -9785,9 +9796,9 @@
               "position": "",
               "gp": 16,
               "goals": 1,
-              "assists": 5,
-              "points": 6,
-              "pim": 6
+              "assists": 6,
+              "points": 7,
+              "pim": 18
             },
             {
               "id": 5077119,
@@ -9795,9 +9806,9 @@
               "name": "Markus Hancock",
               "position": "F",
               "gp": 16,
-              "goals": 1,
+              "goals": 3,
               "assists": 5,
-              "points": 6,
+              "points": 8,
               "pim": 20
             },
             {
@@ -9818,8 +9829,8 @@
               "position": "F",
               "gp": 16,
               "goals": 1,
-              "assists": 7,
-              "points": 8,
+              "assists": 10,
+              "points": 11,
               "pim": 0
             },
             {
@@ -9845,17 +9856,6 @@
               "pim": 0
             },
             {
-              "id": 5077090,
-              "number": "91",
-              "name": "Jaxon Lowther",
-              "position": "F",
-              "gp": 16,
-              "goals": 2,
-              "assists": 2,
-              "points": 4,
-              "pim": 22
-            },
-            {
               "id": 5077201,
               "number": "93",
               "name": "Kaesi Giebelhaus (AP)",
@@ -9873,8 +9873,8 @@
               "position": "D",
               "gp": 9,
               "goals": 0,
-              "assists": 2,
-              "points": 2,
+              "assists": 3,
+              "points": 3,
               "pim": 2
             }
           ]
@@ -9882,14 +9882,14 @@
         {
           "id": 398238,
           "name": "Calgary Rockies",
-          "gp": 17,
+          "gp": 18,
           "players": [
             {
               "id": 5423277,
               "number": "",
               "name": "Braydan Kopec",
               "position": "",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9900,7 +9900,7 @@
               "number": "",
               "name": "Nicolas Chirtic",
               "position": "",
-              "gp": 3,
+              "gp": 4,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9911,7 +9911,7 @@
               "number": "",
               "name": "Peyton Felzmann",
               "position": "",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -9955,11 +9955,11 @@
               "number": "5",
               "name": "Nicholas Shular",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 4,
               "assists": 9,
               "points": 13,
-              "pim": 25
+              "pim": 37
             },
             {
               "id": 5076770,
@@ -9988,11 +9988,11 @@
               "number": "8",
               "name": "Cooper Curry",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 3,
               "assists": 1,
               "points": 4,
-              "pim": 18
+              "pim": 23
             },
             {
               "id": 5134675,
@@ -10010,7 +10010,7 @@
               "number": "9",
               "name": "Toews Heggedal",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 3,
               "assists": 10,
               "points": 13,
@@ -10043,11 +10043,11 @@
               "number": "10",
               "name": "Mackenzie Linn",
               "position": "F",
-              "gp": 13,
-              "goals": 7,
+              "gp": 14,
+              "goals": 8,
               "assists": 2,
-              "points": 9,
-              "pim": 31
+              "points": 10,
+              "pim": 43
             },
             {
               "id": 5077113,
@@ -10065,11 +10065,11 @@
               "number": "11",
               "name": "Kylar Alves",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 5,
               "assists": 8,
               "points": 13,
-              "pim": 30
+              "pim": 32
             },
             {
               "id": 5077074,
@@ -10098,11 +10098,11 @@
               "number": "13",
               "name": "Xavier Barrett",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
               "assists": 7,
               "points": 10,
-              "pim": 63
+              "pim": 65
             },
             {
               "id": 5077370,
@@ -10153,7 +10153,7 @@
               "number": "18",
               "name": "Brayden Pickard",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 2,
               "assists": 9,
               "points": 11,
@@ -10175,10 +10175,10 @@
               "number": "19",
               "name": "Matthew Morrow",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
-              "assists": 5,
-              "points": 8,
+              "assists": 6,
+              "points": 9,
               "pim": 42
             },
             {
@@ -10208,7 +10208,7 @@
               "number": "20",
               "name": "Curtis Troeger",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 6,
               "assists": 6,
               "points": 12,
@@ -10219,7 +10219,7 @@
               "number": "21",
               "name": "Dane Wood",
               "position": "F",
-              "gp": 9,
+              "gp": 10,
               "goals": 3,
               "assists": 1,
               "points": 4,
@@ -10230,11 +10230,11 @@
               "number": "22",
               "name": "Kydon Hemsing",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 4,
               "points": 4,
-              "pim": 32
+              "pim": 34
             },
             {
               "id": 5076748,
@@ -10274,7 +10274,7 @@
               "number": "34",
               "name": "Kyler Olsen",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -10296,7 +10296,7 @@
               "number": "53",
               "name": "Linden Cook",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 2,
               "assists": 2,
               "points": 4,
@@ -10351,7 +10351,7 @@
               "number": "88",
               "name": "Lincoln Schultz",
               "position": "F",
-              "gp": 3,
+              "gp": 4,
               "goals": 1,
               "assists": 0,
               "points": 1,
@@ -10362,18 +10362,18 @@
         {
           "id": 398239,
           "name": "Calgary Stallions",
-          "gp": 18,
+          "gp": 19,
           "players": [
             {
               "id": 5076946,
               "number": "",
               "name": "Ryan Hefferan",
               "position": "D",
-              "gp": 10,
+              "gp": 11,
               "goals": 2,
               "assists": 3,
               "points": 5,
-              "pim": 18
+              "pim": 30
             },
             {
               "id": 5346224,
@@ -10402,11 +10402,11 @@
               "number": "",
               "name": "Colton Loria (AP)",
               "position": "",
-              "gp": 1,
+              "gp": 2,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
+              "assists": 1,
+              "points": 1,
+              "pim": 2
             },
             {
               "id": 5344904,
@@ -10468,7 +10468,7 @@
               "number": "1",
               "name": "Owen West",
               "position": "G",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -10479,7 +10479,7 @@
               "number": "3",
               "name": "Tony Onespot",
               "position": "",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -10490,21 +10490,21 @@
               "number": "4",
               "name": "Devon Jolleys",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
-              "assists": 7,
-              "points": 9,
-              "pim": 37
+              "assists": 8,
+              "points": 10,
+              "pim": 63
             },
             {
               "id": 5260423,
               "number": "6",
               "name": "Nickalaus Jones",
               "position": "",
-              "gp": 11,
-              "goals": 0,
+              "gp": 12,
+              "goals": 1,
               "assists": 1,
-              "points": 1,
+              "points": 2,
               "pim": 0
             },
             {
@@ -10512,62 +10512,62 @@
               "number": "8",
               "name": "Kyson Trinh",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 3,
-              "assists": 5,
-              "points": 8,
-              "pim": 25
+              "assists": 7,
+              "points": 10,
+              "pim": 27
             },
             {
               "id": 5076768,
               "number": "10",
               "name": "Sean Morin",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 2,
               "assists": 1,
               "points": 3,
-              "pim": 40
+              "pim": 44
             },
             {
               "id": 5076765,
               "number": "11",
               "name": "Lucas Derdall",
               "position": "D",
-              "gp": 18,
+              "gp": 19,
               "goals": 1,
-              "assists": 7,
-              "points": 8,
-              "pim": 48
+              "assists": 8,
+              "points": 9,
+              "pim": 54
             },
             {
               "id": 5077092,
               "number": "14",
               "name": "Sebastien Pyke",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 3,
               "assists": 2,
               "points": 5,
-              "pim": 42
+              "pim": 44
             },
             {
               "id": 5076788,
               "number": "15",
               "name": "Greg Milne",
               "position": "F",
-              "gp": 18,
-              "goals": 6,
-              "assists": 5,
-              "points": 11,
-              "pim": 30
+              "gp": 19,
+              "goals": 7,
+              "assists": 7,
+              "points": 14,
+              "pim": 36
             },
             {
               "id": 5133087,
               "number": "16",
               "name": "Tyson Ness",
               "position": "F",
-              "gp": 11,
+              "gp": 12,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -10578,18 +10578,18 @@
               "number": "17",
               "name": "Wylde Wagner",
               "position": "",
-              "gp": 5,
+              "gp": 6,
               "goals": 0,
               "assists": 0,
               "points": 0,
-              "pim": 0
+              "pim": 14
             },
             {
               "id": 5279210,
               "number": "18",
               "name": "Denali Okemow",
               "position": "",
-              "gp": 11,
+              "gp": 12,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -10600,18 +10600,18 @@
               "number": "19",
               "name": "Leo Facca",
               "position": "",
-              "gp": 15,
-              "goals": 1,
-              "assists": 2,
-              "points": 3,
-              "pim": 2
+              "gp": 16,
+              "goals": 2,
+              "assists": 3,
+              "points": 5,
+              "pim": 4
             },
             {
               "id": 5077301,
               "number": "20",
               "name": "Brendan Nevins-Layte",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -10622,7 +10622,7 @@
               "number": "31",
               "name": "Matthew Tucker",
               "position": "G",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -10633,7 +10633,7 @@
               "number": "53",
               "name": "Bennett Vieweger",
               "position": "",
-              "gp": 5,
+              "gp": 6,
               "goals": 1,
               "assists": 0,
               "points": 1,
@@ -10644,32 +10644,32 @@
               "number": "71",
               "name": "Charlie Rowe",
               "position": "",
-              "gp": 11,
+              "gp": 12,
               "goals": 0,
               "assists": 0,
               "points": 0,
-              "pim": 34
+              "pim": 48
             },
             {
               "id": 5133919,
               "number": "76",
               "name": "Colton Shedden",
               "position": "D",
-              "gp": 18,
-              "goals": 1,
+              "gp": 19,
+              "goals": 2,
               "assists": 4,
-              "points": 5,
-              "pim": 70
+              "points": 6,
+              "pim": 74
             },
             {
               "id": 5076945,
               "number": "77",
               "name": "Kage Grenkow",
               "position": "F",
-              "gp": 18,
-              "goals": 11,
+              "gp": 19,
+              "goals": 12,
               "assists": 5,
-              "points": 16,
+              "points": 17,
               "pim": 18
             }
           ]
@@ -10677,7 +10677,7 @@
         {
           "id": 398240,
           "name": "Coquitlam HC",
-          "gp": 16,
+          "gp": 17,
           "players": [
             {
               "id": 5401967,
@@ -10695,18 +10695,18 @@
               "number": "",
               "name": "Matteo Kokkas (AP)",
               "position": "",
-              "gp": 2,
+              "gp": 3,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 6
+              "assists": 1,
+              "points": 1,
+              "pim": 8
             },
             {
               "id": 5077467,
               "number": "1",
               "name": "Sebastian Belli",
               "position": "G",
-              "gp": 11,
+              "gp": 12,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -10717,10 +10717,10 @@
               "number": "2",
               "name": "Simon Gvozdev",
               "position": "D",
-              "gp": 16,
-              "goals": 0,
+              "gp": 17,
+              "goals": 1,
               "assists": 9,
-              "points": 9,
+              "points": 10,
               "pim": 12
             },
             {
@@ -10728,7 +10728,7 @@
               "number": "3",
               "name": "Greyson Howse",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 3,
               "points": 3,
@@ -10739,7 +10739,7 @@
               "number": "4",
               "name": "Luca Misceo",
               "position": "D",
-              "gp": 13,
+              "gp": 14,
               "goals": 2,
               "assists": 3,
               "points": 5,
@@ -10750,7 +10750,7 @@
               "number": "8",
               "name": "Ashwin Manhas",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -10761,7 +10761,7 @@
               "number": "9",
               "name": "Austin Pavan",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 15,
               "assists": 13,
               "points": 28,
@@ -10772,11 +10772,11 @@
               "number": "10",
               "name": "Ethan Caputo",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 2,
               "assists": 9,
               "points": 11,
-              "pim": 34
+              "pim": 36
             },
             {
               "id": 5077024,
@@ -10794,7 +10794,7 @@
               "number": "13",
               "name": "Cameron Ogilvie",
               "position": "F",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -10816,7 +10816,7 @@
               "number": "17",
               "name": "Riley Horne",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -10827,7 +10827,7 @@
               "number": "20",
               "name": "Mason McWhirter",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 5,
               "assists": 5,
               "points": 10,
@@ -10838,22 +10838,22 @@
               "number": "22",
               "name": "Danwoo Kim",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 13,
               "assists": 8,
               "points": 21,
-              "pim": 16
+              "pim": 18
             },
             {
               "id": 5077004,
               "number": "26",
               "name": "Keenen Canales",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 14,
-              "assists": 24,
-              "points": 38,
-              "pim": 30
+              "assists": 25,
+              "points": 39,
+              "pim": 32
             },
             {
               "id": 5076810,
@@ -10871,7 +10871,7 @@
               "number": "31",
               "name": "Joel Paladino",
               "position": "G",
-              "gp": 14,
+              "gp": 15,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -10882,7 +10882,7 @@
               "number": "34",
               "name": "Dominic Allegretto",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 6,
               "assists": 9,
               "points": 15,
@@ -10904,10 +10904,10 @@
               "number": "74",
               "name": "Christiano D’Addabbo",
               "position": "F",
-              "gp": 16,
-              "goals": 21,
+              "gp": 17,
+              "goals": 22,
               "assists": 28,
-              "points": 49,
+              "points": 50,
               "pim": 2
             },
             {
@@ -10915,7 +10915,7 @@
               "number": "77",
               "name": "Markus Halliwell",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 14,
               "assists": 22,
               "points": 36,
@@ -10926,10 +10926,10 @@
               "number": "80",
               "name": "Timur Kolakov",
               "position": "D",
-              "gp": 16,
-              "goals": 1,
-              "assists": 1,
-              "points": 2,
+              "gp": 17,
+              "goals": 2,
+              "assists": 2,
+              "points": 4,
               "pim": 8
             },
             {
@@ -10937,18 +10937,18 @@
               "number": "91",
               "name": "Charlie Pena",
               "position": "F",
-              "gp": 10,
+              "gp": 11,
               "goals": 1,
               "assists": 2,
               "points": 3,
-              "pim": 62
+              "pim": 64
             }
           ]
         },
         {
           "id": 398241,
           "name": "Cowichan Jr Capitals",
-          "gp": 18,
+          "gp": 19,
           "players": [
             {
               "id": 5339624,
@@ -11021,7 +11021,7 @@
               "number": "1",
               "name": "Nevan Coburn",
               "position": "G",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -11032,10 +11032,10 @@
               "number": "2",
               "name": "Ian Jaksch",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 9,
-              "assists": 19,
-              "points": 28,
+              "assists": 21,
+              "points": 30,
               "pim": 73
             },
             {
@@ -11043,11 +11043,11 @@
               "number": "3",
               "name": "Tripp Reynolds",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 19,
               "points": 20,
-              "pim": 22
+              "pim": 24
             },
             {
               "id": 5077258,
@@ -11065,7 +11065,7 @@
               "number": "7",
               "name": "Barrett Fogolin",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
               "assists": 10,
               "points": 13,
@@ -11087,7 +11087,7 @@
               "number": "8",
               "name": "Yutah Noble",
               "position": "D",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 9,
               "points": 9,
@@ -11109,10 +11109,10 @@
               "number": "9",
               "name": "Matthew Boekelder",
               "position": "F",
-              "gp": 18,
-              "goals": 7,
+              "gp": 19,
+              "goals": 8,
               "assists": 6,
-              "points": 13,
+              "points": 14,
               "pim": 2
             },
             {
@@ -11131,10 +11131,10 @@
               "number": "11",
               "name": "Blake Sanderson",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 14,
-              "assists": 17,
-              "points": 31,
+              "assists": 18,
+              "points": 32,
               "pim": 10
             },
             {
@@ -11153,7 +11153,7 @@
               "number": "12",
               "name": "Sunjai Sharma",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 0,
               "points": 1,
@@ -11164,7 +11164,7 @@
               "number": "14",
               "name": "Thomas Gularte",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 2,
               "assists": 2,
               "points": 4,
@@ -11208,7 +11208,7 @@
               "number": "17",
               "name": "Karsa Piros (AP)",
               "position": "F",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -11219,7 +11219,7 @@
               "number": "18",
               "name": "Jax Lefebvre",
               "position": "",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -11241,11 +11241,11 @@
               "number": "20",
               "name": "Cooper Hollink",
               "position": "",
-              "gp": 18,
+              "gp": 19,
               "goals": 1,
               "assists": 2,
               "points": 3,
-              "pim": 4
+              "pim": 6
             },
             {
               "id": 5077340,
@@ -11263,7 +11263,7 @@
               "number": "22",
               "name": "Cole Morgan",
               "position": "D",
-              "gp": 18,
+              "gp": 19,
               "goals": 1,
               "assists": 4,
               "points": 5,
@@ -11296,7 +11296,7 @@
               "number": "30",
               "name": "Daniel Russell",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -11340,10 +11340,10 @@
               "number": "91",
               "name": "Gavin Mandzuk (AP)",
               "position": "F",
-              "gp": 0,
-              "goals": 0,
+              "gp": 1,
+              "goals": 1,
               "assists": 0,
-              "points": 0,
+              "points": 1,
               "pim": 0
             },
             {
@@ -11351,7 +11351,7 @@
               "number": "93",
               "name": "Eli Menard (AP)",
               "position": "F",
-              "gp": 0,
+              "gp": 1,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -11655,7 +11655,7 @@
               "goals": 2,
               "assists": 5,
               "points": 7,
-              "pim": 28
+              "pim": 30
             },
             {
               "id": 5077164,
@@ -11663,9 +11663,9 @@
               "name": "Tristan Klaus",
               "position": "D",
               "gp": 18,
-              "goals": 3,
-              "assists": 9,
-              "points": 12,
+              "goals": 4,
+              "assists": 10,
+              "points": 14,
               "pim": 10
             },
             {
@@ -11675,8 +11675,8 @@
               "position": "",
               "gp": 14,
               "goals": 0,
-              "assists": 1,
-              "points": 1,
+              "assists": 2,
+              "points": 2,
               "pim": 6
             },
             {
@@ -11685,9 +11685,9 @@
               "name": "Cruz Gatnicki",
               "position": "F",
               "gp": 18,
-              "goals": 3,
+              "goals": 5,
               "assists": 5,
-              "points": 8,
+              "points": 10,
               "pim": 6
             },
             {
@@ -11707,9 +11707,9 @@
               "name": "Ryan Quintilio",
               "position": "F",
               "gp": 18,
-              "goals": 11,
-              "assists": 11,
-              "points": 22,
+              "goals": 12,
+              "assists": 12,
+              "points": 24,
               "pim": 16
             },
             {
@@ -11718,9 +11718,9 @@
               "name": "Zhaine Arcand",
               "position": "F",
               "gp": 16,
-              "goals": 5,
-              "assists": 2,
-              "points": 7,
+              "goals": 6,
+              "assists": 3,
+              "points": 9,
               "pim": 12
             },
             {
@@ -11730,9 +11730,9 @@
               "position": "F",
               "gp": 17,
               "goals": 1,
-              "assists": 8,
-              "points": 9,
-              "pim": 58
+              "assists": 10,
+              "points": 11,
+              "pim": 62
             },
             {
               "id": 5206389,
@@ -11741,8 +11741,8 @@
               "position": "",
               "gp": 15,
               "goals": 3,
-              "assists": 5,
-              "points": 8,
+              "assists": 6,
+              "points": 9,
               "pim": 2
             },
             {
@@ -11762,9 +11762,9 @@
               "name": "Dylan Bruce",
               "position": "F",
               "gp": 16,
-              "goals": 5,
-              "assists": 5,
-              "points": 10,
+              "goals": 6,
+              "assists": 6,
+              "points": 12,
               "pim": 31
             },
             {
@@ -11795,9 +11795,9 @@
               "name": "Hunter Anderson",
               "position": "",
               "gp": 17,
-              "goals": 5,
+              "goals": 6,
               "assists": 3,
-              "points": 8,
+              "points": 9,
               "pim": 65
             },
             {
@@ -11807,9 +11807,9 @@
               "position": "",
               "gp": 17,
               "goals": 4,
-              "assists": 7,
-              "points": 11,
-              "pim": 11
+              "assists": 9,
+              "points": 13,
+              "pim": 23
             },
             {
               "id": 5083568,
@@ -11817,9 +11817,9 @@
               "name": "Emmanuel (Manny) Aboagye",
               "position": "",
               "gp": 18,
-              "goals": 4,
-              "assists": 11,
-              "points": 15,
+              "goals": 6,
+              "assists": 13,
+              "points": 19,
               "pim": 24
             },
             {
@@ -11829,8 +11829,8 @@
               "position": "",
               "gp": 10,
               "goals": 0,
-              "assists": 4,
-              "points": 4,
+              "assists": 5,
+              "points": 5,
               "pim": 4
             },
             {
@@ -11840,8 +11840,8 @@
               "position": "",
               "gp": 9,
               "goals": 9,
-              "assists": 8,
-              "points": 17,
+              "assists": 11,
+              "points": 20,
               "pim": 32
             },
             {
@@ -11872,9 +11872,9 @@
               "name": "Tavin Vos",
               "position": "F",
               "gp": 18,
-              "goals": 9,
-              "assists": 16,
-              "points": 25,
+              "goals": 10,
+              "assists": 17,
+              "points": 27,
               "pim": 14
             },
             {
@@ -11897,7 +11897,7 @@
               "goals": 1,
               "assists": 0,
               "points": 1,
-              "pim": 6
+              "pim": 8
             },
             {
               "id": 5076925,
@@ -11915,29 +11915,18 @@
         {
           "id": 398244,
           "name": "Kootenay HA",
-          "gp": 17,
+          "gp": 18,
           "players": [
             {
               "id": 5077490,
               "number": "1",
               "name": "Corbin Watson",
               "position": "G",
-              "gp": 17,
+              "gp": 18,
               "goals": 0,
               "assists": 0,
               "points": 0,
               "pim": 0
-            },
-            {
-              "id": 5077261,
-              "number": "5",
-              "name": "Hendrix Pratt",
-              "position": "D",
-              "gp": 4,
-              "goals": 1,
-              "assists": 1,
-              "points": 2,
-              "pim": 12
             },
             {
               "id": 5076980,
@@ -11966,21 +11955,21 @@
               "number": "8",
               "name": "Karter Russell",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 3,
-              "assists": 14,
-              "points": 17,
-              "pim": 12
+              "assists": 15,
+              "points": 18,
+              "pim": 14
             },
             {
               "id": 5077248,
               "number": "9",
               "name": "Tobin Donahue",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
-              "assists": 3,
-              "points": 4,
+              "assists": 4,
+              "points": 5,
               "pim": 16
             },
             {
@@ -11995,26 +11984,15 @@
               "pim": 24
             },
             {
-              "id": 5077299,
-              "number": "11",
-              "name": "Jacob Heinonen",
-              "position": "F",
-              "gp": 11,
-              "goals": 6,
-              "assists": 4,
-              "points": 10,
-              "pim": 11
-            },
-            {
               "id": 5076738,
               "number": "13",
               "name": "Preston Oler",
               "position": "F",
-              "gp": 17,
-              "goals": 4,
+              "gp": 18,
+              "goals": 5,
               "assists": 8,
-              "points": 12,
-              "pim": 8
+              "points": 13,
+              "pim": 10
             },
             {
               "id": 5076842,
@@ -12032,7 +12010,7 @@
               "number": "15",
               "name": "Tobias Tomek",
               "position": "D",
-              "gp": 6,
+              "gp": 7,
               "goals": 0,
               "assists": 4,
               "points": 4,
@@ -12043,10 +12021,10 @@
               "number": "16",
               "name": "Liam Roberts",
               "position": "",
-              "gp": 9,
+              "gp": 10,
               "goals": 1,
-              "assists": 0,
-              "points": 1,
+              "assists": 1,
+              "points": 2,
               "pim": 30
             },
             {
@@ -12065,10 +12043,10 @@
               "number": "18",
               "name": "Jaxon Derosier",
               "position": "F",
-              "gp": 14,
-              "goals": 2,
+              "gp": 15,
+              "goals": 3,
               "assists": 1,
-              "points": 3,
+              "points": 4,
               "pim": 10
             },
             {
@@ -12087,7 +12065,7 @@
               "number": "20",
               "name": "Riley Stevens (AP)",
               "position": "F",
-              "gp": 5,
+              "gp": 6,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -12098,7 +12076,7 @@
               "number": "21",
               "name": "Knox Turner",
               "position": "",
-              "gp": 11,
+              "gp": 12,
               "goals": 5,
               "assists": 3,
               "points": 8,
@@ -12109,7 +12087,7 @@
               "number": "22",
               "name": "Lane Waugh (AP)",
               "position": "F",
-              "gp": 4,
+              "gp": 5,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -12120,7 +12098,7 @@
               "number": "23",
               "name": "Brady Dyer",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 2,
               "assists": 5,
               "points": 7,
@@ -12131,11 +12109,11 @@
               "number": "24",
               "name": "Logan Rowbotham",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 3,
               "assists": 3,
               "points": 6,
-              "pim": 18
+              "pim": 30
             },
             {
               "id": 5077246,
@@ -12164,18 +12142,18 @@
               "number": "27",
               "name": "Parker Johnston",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
-              "assists": 9,
-              "points": 10,
-              "pim": 33
+              "assists": 10,
+              "points": 11,
+              "pim": 35
             },
             {
               "id": 5076728,
               "number": "28",
               "name": "Lane Johnson",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 5,
               "points": 6,
@@ -12186,10 +12164,10 @@
               "number": "29",
               "name": "Wyatt Borys",
               "position": "F",
-              "gp": 17,
-              "goals": 11,
+              "gp": 18,
+              "goals": 13,
               "assists": 7,
-              "points": 18,
+              "points": 20,
               "pim": 40
             },
             {
@@ -12197,7 +12175,7 @@
               "number": "35",
               "name": "Mateo Sinclair",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -12248,22 +12226,11 @@
               "pim": 0
             },
             {
-              "id": 5077228,
-              "number": "43",
-              "name": "Ason Apesis",
-              "position": "F",
-              "gp": 9,
-              "goals": 1,
-              "assists": 2,
-              "points": 3,
-              "pim": 12
-            },
-            {
               "id": 5076848,
               "number": "45",
               "name": "Liam Barker (AP)",
               "position": "F",
-              "gp": 3,
+              "gp": 4,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -12274,11 +12241,11 @@
               "number": "48",
               "name": "Macai Calder",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 1,
               "assists": 9,
               "points": 10,
-              "pim": 24
+              "pim": 28
             },
             {
               "id": 5077205,
@@ -12307,7 +12274,7 @@
               "number": "55",
               "name": "Maksym Vershetskyi",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 14,
               "assists": 6,
               "points": 20,
@@ -12338,8 +12305,8 @@
               "position": "",
               "gp": 4,
               "goals": 0,
-              "assists": 2,
-              "points": 2,
+              "assists": 3,
+              "points": 3,
               "pim": 2
             },
             {
@@ -12349,8 +12316,8 @@
               "position": "",
               "gp": 3,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
+              "assists": 1,
+              "points": 1,
               "pim": 12
             },
             {
@@ -12406,7 +12373,7 @@
               "goals": 1,
               "assists": 4,
               "points": 5,
-              "pim": 36
+              "pim": 38
             },
             {
               "id": 5077072,
@@ -12414,9 +12381,9 @@
               "name": "Daniel Havard",
               "position": "F",
               "gp": 19,
-              "goals": 13,
+              "goals": 14,
               "assists": 15,
-              "points": 28,
+              "points": 29,
               "pim": 20
             },
             {
@@ -12436,10 +12403,10 @@
               "name": "Mathew Gordon",
               "position": "F",
               "gp": 19,
-              "goals": 16,
+              "goals": 17,
               "assists": 7,
-              "points": 23,
-              "pim": 8
+              "points": 24,
+              "pim": 10
             },
             {
               "id": 5108217,
@@ -12470,8 +12437,8 @@
               "position": "F",
               "gp": 19,
               "goals": 6,
-              "assists": 6,
-              "points": 12,
+              "assists": 7,
+              "points": 13,
               "pim": 38
             },
             {
@@ -12525,8 +12492,8 @@
               "position": "G",
               "gp": 17,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
+              "assists": 1,
+              "points": 1,
               "pim": 0
             },
             {
@@ -12535,10 +12502,10 @@
               "name": "Dávid Szilágyi",
               "position": "D",
               "gp": 19,
-              "goals": 5,
-              "assists": 7,
-              "points": 12,
-              "pim": 20
+              "goals": 7,
+              "assists": 8,
+              "points": 15,
+              "pim": 22
             },
             {
               "id": 5077108,
@@ -12580,8 +12547,8 @@
               "position": "F",
               "gp": 19,
               "goals": 5,
-              "assists": 11,
-              "points": 16,
+              "assists": 12,
+              "points": 17,
               "pim": 14
             },
             {
@@ -12590,9 +12557,9 @@
               "name": "Dominic Ponte",
               "position": "F",
               "gp": 19,
-              "goals": 6,
+              "goals": 8,
               "assists": 9,
-              "points": 15,
+              "points": 17,
               "pim": 14
             },
             {
@@ -12602,8 +12569,8 @@
               "position": "",
               "gp": 18,
               "goals": 4,
-              "assists": 9,
-              "points": 13,
+              "assists": 10,
+              "points": 14,
               "pim": 33
             },
             {
@@ -12624,8 +12591,8 @@
               "position": "F",
               "gp": 4,
               "goals": 0,
-              "assists": 1,
-              "points": 1,
+              "assists": 2,
+              "points": 2,
               "pim": 0
             },
             {
@@ -12635,8 +12602,8 @@
               "position": "F",
               "gp": 19,
               "goals": 9,
-              "assists": 14,
-              "points": 23,
+              "assists": 15,
+              "points": 24,
               "pim": 2
             },
             {
@@ -12648,7 +12615,7 @@
               "goals": 7,
               "assists": 3,
               "points": 10,
-              "pim": 16
+              "pim": 18
             },
             {
               "id": 5077097,
@@ -12678,9 +12645,9 @@
               "name": "Liam Keith",
               "position": "",
               "gp": 14,
-              "goals": 5,
+              "goals": 6,
               "assists": 5,
-              "points": 10,
+              "points": 11,
               "pim": 49
             },
             {
@@ -12699,14 +12666,14 @@
         {
           "id": 398246,
           "name": "Lethbridge United",
-          "gp": 18,
+          "gp": 19,
           "players": [
             {
               "id": 5076942,
               "number": "1",
               "name": "Lucas Pasemko",
               "position": "G",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -12717,10 +12684,10 @@
               "number": "2",
               "name": "William Keraiff",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 1,
-              "assists": 3,
-              "points": 4,
+              "assists": 4,
+              "points": 5,
               "pim": 6
             },
             {
@@ -12728,22 +12695,22 @@
               "number": "5",
               "name": "Miron Chshebrov",
               "position": "D",
-              "gp": 11,
-              "goals": 4,
-              "assists": 1,
-              "points": 5,
-              "pim": 2
+              "gp": 12,
+              "goals": 5,
+              "assists": 2,
+              "points": 7,
+              "pim": 6
             },
             {
               "id": 5077036,
               "number": "7",
               "name": "Benson Wirun",
               "position": "D",
-              "gp": 17,
+              "gp": 18,
               "goals": 0,
               "assists": 3,
               "points": 3,
-              "pim": 6
+              "pim": 18
             },
             {
               "id": 5077132,
@@ -12761,22 +12728,22 @@
               "number": "9",
               "name": "Carter Jensen",
               "position": "D",
-              "gp": 18,
-              "goals": 6,
-              "assists": 14,
-              "points": 20,
-              "pim": 44
+              "gp": 19,
+              "goals": 7,
+              "assists": 15,
+              "points": 22,
+              "pim": 58
             },
             {
               "id": 5089083,
               "number": "10",
               "name": "Roman Losev",
               "position": "F",
-              "gp": 4,
-              "goals": 0,
-              "assists": 3,
-              "points": 3,
-              "pim": 2
+              "gp": 5,
+              "goals": 2,
+              "assists": 5,
+              "points": 7,
+              "pim": 6
             },
             {
               "id": 5076973,
@@ -12794,11 +12761,11 @@
               "number": "11",
               "name": "Reid Brown",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 0,
               "assists": 2,
               "points": 2,
-              "pim": 16
+              "pim": 28
             },
             {
               "id": 5077109,
@@ -12816,10 +12783,10 @@
               "number": "13",
               "name": "Nolan Sass",
               "position": "F",
-              "gp": 18,
-              "goals": 2,
+              "gp": 19,
+              "goals": 3,
               "assists": 1,
-              "points": 3,
+              "points": 4,
               "pim": 8
             },
             {
@@ -12827,33 +12794,33 @@
               "number": "14",
               "name": "Drake Butterwick",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 1,
-              "assists": 7,
-              "points": 8,
-              "pim": 26
+              "assists": 8,
+              "points": 9,
+              "pim": 42
             },
             {
               "id": 5077348,
               "number": "16",
               "name": "Ryder Hagel",
               "position": "F",
-              "gp": 12,
+              "gp": 13,
               "goals": 6,
-              "assists": 5,
-              "points": 11,
-              "pim": 6
+              "assists": 6,
+              "points": 12,
+              "pim": 8
             },
             {
               "id": 5077185,
               "number": "17",
               "name": "Reed Palmarchuk",
               "position": "F",
-              "gp": 18,
+              "gp": 19,
               "goals": 4,
               "assists": 1,
               "points": 5,
-              "pim": 18
+              "pim": 20
             },
             {
               "id": 5076968,
@@ -12871,10 +12838,10 @@
               "number": "18",
               "name": "Luke Zienchuk",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 8,
-              "assists": 6,
-              "points": 14,
+              "assists": 7,
+              "points": 15,
               "pim": 2
             },
             {
@@ -12882,11 +12849,11 @@
               "number": "19",
               "name": "Krish Khullar",
               "position": "F",
-              "gp": 18,
-              "goals": 11,
+              "gp": 19,
+              "goals": 12,
               "assists": 9,
-              "points": 20,
-              "pim": 22
+              "points": 21,
+              "pim": 24
             },
             {
               "id": 5317727,
@@ -12904,7 +12871,7 @@
               "number": "21",
               "name": "Maxim Hunchuk",
               "position": "F",
-              "gp": 17,
+              "gp": 18,
               "goals": 3,
               "assists": 3,
               "points": 6,
@@ -12948,18 +12915,18 @@
               "number": "27",
               "name": "Pearson Sokoloski",
               "position": "F",
-              "gp": 18,
-              "goals": 4,
+              "gp": 19,
+              "goals": 6,
               "assists": 6,
-              "points": 10,
-              "pim": 31
+              "points": 12,
+              "pim": 35
             },
             {
               "id": 5077011,
               "number": "29",
               "name": "Rowan Miller",
               "position": "G",
-              "gp": 18,
+              "gp": 19,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -12970,10 +12937,10 @@
               "number": "44",
               "name": "Radim Javurek",
               "position": "D",
-              "gp": 18,
+              "gp": 19,
               "goals": 2,
-              "assists": 8,
-              "points": 10,
+              "assists": 10,
+              "points": 12,
               "pim": 6
             },
             {
@@ -12981,21 +12948,21 @@
               "number": "92",
               "name": "Maxim Vaneev",
               "position": "F",
-              "gp": 18,
-              "goals": 6,
-              "assists": 21,
-              "points": 27,
-              "pim": 8
+              "gp": 19,
+              "goals": 7,
+              "assists": 24,
+              "points": 31,
+              "pim": 24
             },
             {
               "id": 5351978,
               "number": "96",
               "name": "Pavel Dvorak",
               "position": "F",
-              "gp": 8,
+              "gp": 9,
               "goals": 3,
-              "assists": 2,
-              "points": 5,
+              "assists": 4,
+              "points": 7,
               "pim": 6
             }
           ]
@@ -13834,14 +13801,25 @@
         {
           "id": 398247,
           "name": "Okanagan HC",
-          "gp": 17,
+          "gp": 19,
           "players": [
+            {
+              "id": 5424636,
+              "number": "",
+              "name": "Jamel Abougoush",
+              "position": "",
+              "gp": 2,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "pim": 4
+            },
             {
               "id": 5094856,
               "number": "1",
               "name": "Wade Burton",
               "position": "G",
-              "gp": 17,
+              "gp": 19,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -13885,7 +13863,7 @@
               "number": "4",
               "name": "Nico Giusto",
               "position": "D",
-              "gp": 8,
+              "gp": 10,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -13896,7 +13874,7 @@
               "number": "5",
               "name": "Ryder Oaten",
               "position": "D",
-              "gp": 13,
+              "gp": 15,
               "goals": 0,
               "assists": 8,
               "points": 8,
@@ -13907,7 +13885,7 @@
               "number": "6",
               "name": "Aric Reeve (AP)",
               "position": "D",
-              "gp": 9,
+              "gp": 11,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -13918,7 +13896,7 @@
               "number": "7",
               "name": "Marco Pomponio",
               "position": "F",
-              "gp": 12,
+              "gp": 14,
               "goals": 5,
               "assists": 8,
               "points": 13,
@@ -13929,7 +13907,7 @@
               "number": "8",
               "name": "Kayden Patkau",
               "position": "F",
-              "gp": 17,
+              "gp": 19,
               "goals": 10,
               "assists": 11,
               "points": 21,
@@ -13940,11 +13918,11 @@
               "number": "10",
               "name": "Owen Smailys",
               "position": "F",
-              "gp": 17,
-              "goals": 14,
-              "assists": 21,
-              "points": 35,
-              "pim": 10
+              "gp": 19,
+              "goals": 15,
+              "assists": 23,
+              "points": 38,
+              "pim": 12
             },
             {
               "id": 5077425,
@@ -13962,10 +13940,10 @@
               "number": "11",
               "name": "Josh Weir",
               "position": "F",
-              "gp": 17,
+              "gp": 19,
               "goals": 4,
-              "assists": 17,
-              "points": 21,
+              "assists": 18,
+              "points": 22,
               "pim": 8
             },
             {
@@ -13984,7 +13962,7 @@
               "number": "12",
               "name": "Brennen Hart",
               "position": "D",
-              "gp": 17,
+              "gp": 19,
               "goals": 0,
               "assists": 2,
               "points": 2,
@@ -14006,11 +13984,11 @@
               "number": "13",
               "name": "Kaden Penner",
               "position": "D",
-              "gp": 17,
+              "gp": 19,
               "goals": 4,
               "assists": 7,
               "points": 11,
-              "pim": 32
+              "pim": 34
             },
             {
               "id": 5101426,
@@ -14028,7 +14006,7 @@
               "number": "15",
               "name": "Ashton Seabrook-Siccia",
               "position": "F",
-              "gp": 16,
+              "gp": 18,
               "goals": 3,
               "assists": 2,
               "points": 5,
@@ -14039,21 +14017,21 @@
               "number": "16",
               "name": "Boston Ciccone",
               "position": "F",
-              "gp": 17,
-              "goals": 12,
-              "assists": 14,
-              "points": 26,
-              "pim": 8
+              "gp": 19,
+              "goals": 13,
+              "assists": 15,
+              "points": 28,
+              "pim": 10
             },
             {
               "id": 5099186,
               "number": "17",
               "name": "Jaxon Everett",
               "position": "F",
-              "gp": 17,
-              "goals": 9,
-              "assists": 1,
-              "points": 10,
+              "gp": 19,
+              "goals": 10,
+              "assists": 2,
+              "points": 12,
               "pim": 36
             },
             {
@@ -14072,29 +14050,29 @@
               "number": "18",
               "name": "Samuel Stancati",
               "position": "F",
-              "gp": 17,
+              "gp": 19,
               "goals": 3,
               "assists": 8,
               "points": 11,
-              "pim": 50
+              "pim": 52
             },
             {
               "id": 5254833,
               "number": "19",
               "name": "Jake Myhre",
               "position": "F",
-              "gp": 7,
+              "gp": 9,
               "goals": 3,
               "assists": 7,
               "points": 10,
-              "pim": 2
+              "pim": 4
             },
             {
               "id": 5089371,
               "number": "21",
               "name": "Breton Villemaire",
               "position": "F",
-              "gp": 12,
+              "gp": 14,
               "goals": 0,
               "assists": 1,
               "points": 1,
@@ -14105,7 +14083,7 @@
               "number": "23",
               "name": "Reid Kawaguchi",
               "position": "F",
-              "gp": 16,
+              "gp": 18,
               "goals": 2,
               "assists": 2,
               "points": 4,
@@ -14127,7 +14105,7 @@
               "number": "31",
               "name": "William Marshall",
               "position": "G",
-              "gp": 12,
+              "gp": 14,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -14771,6 +14749,17 @@
           "gp": 17,
           "players": [
             {
+              "id": 5424667,
+              "number": "",
+              "name": "Jacob Heinonen",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5077124,
               "number": "2",
               "name": "Nathaniel Hawley",
@@ -15028,7 +15017,7 @@
         {
           "id": 398249,
           "name": "Titans Hockey Union",
-          "gp": 16,
+          "gp": 17,
           "players": [
             {
               "id": 5076725,
@@ -15046,7 +15035,7 @@
               "number": "5",
               "name": "Alex Miazga",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
               "assists": 4,
               "points": 7,
@@ -15057,7 +15046,7 @@
               "number": "7",
               "name": "Kayne Bennetts",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 4,
               "points": 4,
@@ -15068,7 +15057,7 @@
               "number": "9",
               "name": "Easton Winter",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 4,
               "assists": 7,
               "points": 11,
@@ -15079,21 +15068,21 @@
               "number": "11",
               "name": "Haze Helle",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
               "assists": 5,
               "points": 6,
-              "pim": 41
+              "pim": 43
             },
             {
               "id": 5077028,
               "number": "13",
               "name": "Brady Park",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 2,
-              "assists": 5,
-              "points": 7,
+              "assists": 6,
+              "points": 8,
               "pim": 10
             },
             {
@@ -15101,21 +15090,21 @@
               "number": "16",
               "name": "Sheldon Kucy",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 11,
               "assists": 9,
               "points": 20,
-              "pim": 4
+              "pim": 6
             },
             {
               "id": 5076752,
               "number": "17",
               "name": "Nathan Weaver",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 1,
-              "assists": 5,
-              "points": 6,
+              "assists": 6,
+              "points": 7,
               "pim": 8
             },
             {
@@ -15134,10 +15123,10 @@
               "number": "21",
               "name": "Declan Benson",
               "position": "F",
-              "gp": 15,
-              "goals": 6,
-              "assists": 2,
-              "points": 8,
+              "gp": 16,
+              "goals": 8,
+              "assists": 3,
+              "points": 11,
               "pim": 16
             },
             {
@@ -15145,10 +15134,10 @@
               "number": "22",
               "name": "Gabriel Robitaille",
               "position": "F",
-              "gp": 16,
-              "goals": 3,
-              "assists": 8,
-              "points": 11,
+              "gp": 17,
+              "goals": 4,
+              "assists": 9,
+              "points": 13,
               "pim": 0
             },
             {
@@ -15156,7 +15145,7 @@
               "number": "26",
               "name": "River Whitehead",
               "position": "D",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -15167,18 +15156,18 @@
               "number": "28",
               "name": "Cormac Stewart",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 1,
               "assists": 2,
               "points": 3,
-              "pim": 4
+              "pim": 19
             },
             {
               "id": 5190001,
               "number": "29",
               "name": "Connor Sittler",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 1,
               "assists": 4,
               "points": 5,
@@ -15189,7 +15178,7 @@
               "number": "30",
               "name": "Karsten Keehn",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -15200,10 +15189,10 @@
               "number": "37",
               "name": "Shepard Lehto",
               "position": "F",
-              "gp": 16,
-              "goals": 7,
-              "assists": 4,
-              "points": 11,
+              "gp": 17,
+              "goals": 8,
+              "assists": 5,
+              "points": 13,
               "pim": 29
             },
             {
@@ -15222,7 +15211,7 @@
               "number": "61",
               "name": "Felix Rossignol",
               "position": "G",
-              "gp": 16,
+              "gp": 17,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -15255,21 +15244,21 @@
               "number": "81",
               "name": "Liam Cummings",
               "position": "D",
-              "gp": 13,
+              "gp": 14,
               "goals": 0,
               "assists": 5,
               "points": 5,
-              "pim": 28
+              "pim": 30
             },
             {
               "id": 5076744,
               "number": "83",
               "name": "Liam Hunter",
               "position": "F",
-              "gp": 16,
-              "goals": 5,
-              "assists": 6,
-              "points": 11,
+              "gp": 17,
+              "goals": 6,
+              "assists": 7,
+              "points": 13,
               "pim": 22
             },
             {
@@ -15277,10 +15266,10 @@
               "number": "88",
               "name": "Lincoln Bartel",
               "position": "F",
-              "gp": 16,
+              "gp": 17,
               "goals": 3,
-              "assists": 3,
-              "points": 6,
+              "assists": 4,
+              "points": 7,
               "pim": 4
             },
             {
@@ -15537,7 +15526,7 @@
         {
           "id": 398251,
           "name": "Wolves HC",
-          "gp": 15,
+          "gp": 16,
           "players": [
             {
               "id": 5210840,
@@ -15555,7 +15544,7 @@
               "number": "1",
               "name": "River Terry",
               "position": "G",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -15566,10 +15555,10 @@
               "number": "5",
               "name": "Cullin Camarta",
               "position": "F",
-              "gp": 15,
-              "goals": 5,
+              "gp": 16,
+              "goals": 6,
               "assists": 4,
-              "points": 9,
+              "points": 10,
               "pim": 0
             },
             {
@@ -15577,10 +15566,10 @@
               "number": "9",
               "name": "Milo Nolin",
               "position": "F",
-              "gp": 14,
-              "goals": 1,
+              "gp": 15,
+              "goals": 2,
               "assists": 2,
-              "points": 3,
+              "points": 4,
               "pim": 8
             },
             {
@@ -15588,10 +15577,10 @@
               "number": "13",
               "name": "Jayce Fick",
               "position": "F",
-              "gp": 15,
-              "goals": 1,
+              "gp": 16,
+              "goals": 2,
               "assists": 5,
-              "points": 6,
+              "points": 7,
               "pim": 42
             },
             {
@@ -15599,7 +15588,7 @@
               "number": "17",
               "name": "Deegen Waldner",
               "position": "F",
-              "gp": 13,
+              "gp": 14,
               "goals": 1,
               "assists": 7,
               "points": 8,
@@ -15610,10 +15599,10 @@
               "number": "21",
               "name": "Wyatt Scott",
               "position": "D",
-              "gp": 11,
+              "gp": 12,
               "goals": 2,
-              "assists": 3,
-              "points": 5,
+              "assists": 4,
+              "points": 6,
               "pim": 10
             },
             {
@@ -15632,10 +15621,10 @@
               "number": "29",
               "name": "Kade Gitzel",
               "position": "F",
-              "gp": 12,
+              "gp": 13,
               "goals": 2,
-              "assists": 1,
-              "points": 3,
+              "assists": 2,
+              "points": 4,
               "pim": 4
             },
             {
@@ -15643,7 +15632,7 @@
               "number": "30",
               "name": "Belal Fayad",
               "position": "G",
-              "gp": 15,
+              "gp": 16,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -15654,10 +15643,10 @@
               "number": "41",
               "name": "Grayson Closson",
               "position": "F",
-              "gp": 12,
-              "goals": 3,
-              "assists": 5,
-              "points": 8,
+              "gp": 13,
+              "goals": 4,
+              "assists": 6,
+              "points": 10,
               "pim": 18
             },
             {
@@ -15676,10 +15665,10 @@
               "number": "46",
               "name": "Aidan Sampson",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 2,
-              "assists": 6,
-              "points": 8,
+              "assists": 8,
+              "points": 10,
               "pim": 10
             },
             {
@@ -15687,7 +15676,7 @@
               "number": "55",
               "name": "Parker Labossiere",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 5,
               "assists": 3,
               "points": 8,
@@ -15699,9 +15688,9 @@
               "name": "Artem Astafiev",
               "position": "F",
               "gp": 13,
-              "goals": 10,
-              "assists": 11,
-              "points": 21,
+              "goals": 11,
+              "assists": 12,
+              "points": 23,
               "pim": 31
             },
             {
@@ -15720,10 +15709,10 @@
               "number": "72",
               "name": "Easton Smallwood",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 4,
-              "assists": 3,
-              "points": 7,
+              "assists": 4,
+              "points": 8,
               "pim": 20
             },
             {
@@ -15731,7 +15720,7 @@
               "number": "76",
               "name": "Lucas Beaudry",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 1,
               "assists": 3,
               "points": 4,
@@ -15742,7 +15731,7 @@
               "number": "77",
               "name": "Parker Spencer (AP)",
               "position": "D",
-              "gp": 1,
+              "gp": 2,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -15753,7 +15742,7 @@
               "number": "80",
               "name": "Nate Struik",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 4,
               "assists": 2,
               "points": 6,
@@ -15764,7 +15753,7 @@
               "number": "84",
               "name": "Pryce Myshak",
               "position": "F",
-              "gp": 14,
+              "gp": 15,
               "goals": 3,
               "assists": 3,
               "points": 6,
@@ -15775,7 +15764,7 @@
               "number": "90",
               "name": "Logan Pedersen",
               "position": "D",
-              "gp": 15,
+              "gp": 16,
               "goals": 1,
               "assists": 7,
               "points": 8,
@@ -15786,7 +15775,7 @@
               "number": "97",
               "name": "Cohen Mattern",
               "position": "F",
-              "gp": 15,
+              "gp": 16,
               "goals": 3,
               "assists": 4,
               "points": 7,
