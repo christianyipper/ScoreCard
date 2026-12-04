@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:19:39.393Z",
+  "updatedAt": "2026-12-04T17:59:33.245Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -271,6 +271,17 @@
           "name": "Calgary Rockies",
           "gp": 16,
           "players": [
+            {
+              "id": 5432426,
+              "number": "",
+              "name": "Ayden Moncks (AP)",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
             {
               "id": 5108449,
               "number": "",
@@ -2209,6 +2220,17 @@
               "pim": 0
             },
             {
+              "id": 5432156,
+              "number": "",
+              "name": "Max Murphy",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5415578,
               "number": "",
               "name": "Sawyer Large",
@@ -2720,6 +2742,17 @@
               "assists": 4,
               "points": 10,
               "pim": 16
+            },
+            {
+              "id": 5061872,
+              "number": "89",
+              "name": "Jedrek Tokarczyk (AP)",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             },
             {
               "id": 5077265,
@@ -8706,6 +8739,17 @@
           "name": "Victoria HA",
           "gp": 20,
           "players": [
+            {
+              "id": 5434058,
+              "number": "",
+              "name": "Beau Rummukainen (AP)",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
             {
               "id": 5368451,
               "number": "",
