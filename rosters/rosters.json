@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:59:33.245Z",
+  "updatedAt": "2026-12-05T18:01:41.321Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -3259,6 +3259,17 @@
               "pim": 2
             },
             {
+              "id": 5088323,
+              "number": "13",
+              "name": "Jackson Kurek (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5137489,
               "number": "14",
               "name": "Jesse Panter",
@@ -3701,6 +3712,17 @@
           "name": "HC Edmonton",
           "gp": 17,
           "players": [
+            {
+              "id": 5435137,
+              "number": "",
+              "name": "Jaxon Rogers (AP)",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
             {
               "id": 5422453,
               "number": "",
