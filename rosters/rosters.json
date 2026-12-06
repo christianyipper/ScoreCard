@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:01:41.321Z",
+  "updatedAt": "2026-12-06T17:54:20.530Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -3712,6 +3712,17 @@
           "name": "HC Edmonton",
           "gp": 17,
           "players": [
+            {
+              "id": 5435962,
+              "number": "",
+              "name": "Tyson Tietz",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
             {
               "id": 5435137,
               "number": "",
@@ -15448,6 +15459,17 @@
               "id": 5432112,
               "number": "",
               "name": "Aidan Scherr-Tefft",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5436414,
+              "number": "",
+              "name": "Ludovick Bouchard",
               "position": "",
               "gp": 0,
               "goals": 0,
