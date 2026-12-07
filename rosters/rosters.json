@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:54:20.530Z",
+  "updatedAt": "2026-12-07T22:50:21.630Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -5754,8 +5754,8 @@
               "position": "D",
               "gp": 18,
               "goals": 0,
-              "assists": 9,
-              "points": 9,
+              "assists": 10,
+              "points": 10,
               "pim": 30
             },
             {
@@ -5893,8 +5893,8 @@
               "position": "",
               "gp": 3,
               "goals": 0,
-              "assists": 1,
-              "points": 1,
+              "assists": 0,
+              "points": 0,
               "pim": 0
             },
             {
@@ -5904,8 +5904,8 @@
               "position": "F",
               "gp": 17,
               "goals": 4,
-              "assists": 2,
-              "points": 6,
+              "assists": 3,
+              "points": 7,
               "pim": 10
             },
             {
@@ -5992,8 +5992,8 @@
               "position": "D",
               "gp": 14,
               "goals": 2,
-              "assists": 15,
-              "points": 17,
+              "assists": 14,
+              "points": 16,
               "pim": 35
             },
             {
@@ -6036,8 +6036,8 @@
               "position": "F",
               "gp": 16,
               "goals": 10,
-              "assists": 19,
-              "points": 29,
+              "assists": 18,
+              "points": 28,
               "pim": 17
             },
             {
@@ -6069,8 +6069,8 @@
               "position": "D",
               "gp": 12,
               "goals": 0,
-              "assists": 5,
-              "points": 5,
+              "assists": 6,
+              "points": 6,
               "pim": 35
             },
             {
@@ -6091,8 +6091,8 @@
               "position": "F",
               "gp": 17,
               "goals": 18,
-              "assists": 8,
-              "points": 26,
+              "assists": 9,
+              "points": 27,
               "pim": 38
             },
             {
@@ -6306,9 +6306,9 @@
               "name": "Logan Grant",
               "position": "D",
               "gp": 16,
-              "goals": 6,
+              "goals": 7,
               "assists": 9,
-              "points": 15,
+              "points": 16,
               "pim": 20
             },
             {
@@ -6318,8 +6318,8 @@
               "position": "D",
               "gp": 16,
               "goals": 2,
-              "assists": 8,
-              "points": 10,
+              "assists": 9,
+              "points": 11,
               "pim": 26
             },
             {
@@ -6340,8 +6340,8 @@
               "position": "F",
               "gp": 17,
               "goals": 5,
-              "assists": 4,
-              "points": 9,
+              "assists": 5,
+              "points": 10,
               "pim": 34
             },
             {
@@ -6373,8 +6373,8 @@
               "position": "D",
               "gp": 17,
               "goals": 1,
-              "assists": 2,
-              "points": 3,
+              "assists": 3,
+              "points": 4,
               "pim": 64
             },
             {
@@ -6383,9 +6383,9 @@
               "name": "Nash Bjorndalen",
               "position": "D",
               "gp": 16,
-              "goals": 1,
+              "goals": 0,
               "assists": 3,
-              "points": 4,
+              "points": 3,
               "pim": 26
             },
             {
@@ -6549,8 +6549,8 @@
               "position": "F",
               "gp": 17,
               "goals": 8,
-              "assists": 13,
-              "points": 21,
+              "assists": 12,
+              "points": 20,
               "pim": 24
             },
             {
@@ -6560,8 +6560,8 @@
               "position": "F",
               "gp": 15,
               "goals": 8,
-              "assists": 9,
-              "points": 17,
+              "assists": 7,
+              "points": 15,
               "pim": 20
             }
           ]
@@ -6611,8 +6611,8 @@
               "position": "D",
               "gp": 17,
               "goals": 0,
-              "assists": 4,
-              "points": 4,
+              "assists": 3,
+              "points": 3,
               "pim": 4
             },
             {
@@ -6688,8 +6688,8 @@
               "position": "F",
               "gp": 19,
               "goals": 2,
-              "assists": 4,
-              "points": 6,
+              "assists": 5,
+              "points": 7,
               "pim": 12
             },
             {
@@ -6809,8 +6809,8 @@
               "position": "D",
               "gp": 19,
               "goals": 1,
-              "assists": 9,
-              "points": 10,
+              "assists": 8,
+              "points": 9,
               "pim": 20
             },
             {
@@ -6820,8 +6820,8 @@
               "position": "F",
               "gp": 11,
               "goals": 1,
-              "assists": 2,
-              "points": 3,
+              "assists": 1,
+              "points": 2,
               "pim": 4
             },
             {
@@ -6970,8 +6970,8 @@
               "position": "F",
               "gp": 25,
               "goals": 16,
-              "assists": 15,
-              "points": 31,
+              "assists": 16,
+              "points": 32,
               "pim": 38
             },
             {
@@ -7003,8 +7003,8 @@
               "position": "F",
               "gp": 14,
               "goals": 9,
-              "assists": 4,
-              "points": 13,
+              "assists": 5,
+              "points": 14,
               "pim": 2
             },
             {
@@ -7091,8 +7091,8 @@
               "position": "",
               "gp": 25,
               "goals": 4,
-              "assists": 7,
-              "points": 11,
+              "assists": 6,
+              "points": 10,
               "pim": 82
             },
             {
@@ -8065,8 +8065,8 @@
               "position": "D",
               "gp": 19,
               "goals": 4,
-              "assists": 7,
-              "points": 11,
+              "assists": 8,
+              "points": 12,
               "pim": 6
             },
             {
@@ -8109,8 +8109,8 @@
               "position": "F",
               "gp": 19,
               "goals": 2,
-              "assists": 4,
-              "points": 6,
+              "assists": 3,
+              "points": 5,
               "pim": 18
             },
             {
@@ -8131,8 +8131,8 @@
               "position": "F",
               "gp": 19,
               "goals": 10,
-              "assists": 3,
-              "points": 13,
+              "assists": 2,
+              "points": 12,
               "pim": 51
             },
             {
@@ -8142,8 +8142,8 @@
               "position": "F",
               "gp": 19,
               "goals": 6,
-              "assists": 11,
-              "points": 17,
+              "assists": 9,
+              "points": 15,
               "pim": 0
             },
             {
@@ -8164,8 +8164,8 @@
               "position": "F",
               "gp": 17,
               "goals": 3,
-              "assists": 2,
-              "points": 5,
+              "assists": 3,
+              "points": 6,
               "pim": 2
             },
             {
@@ -8219,8 +8219,8 @@
               "position": "F",
               "gp": 19,
               "goals": 6,
-              "assists": 12,
-              "points": 18,
+              "assists": 13,
+              "points": 19,
               "pim": 19
             },
             {
@@ -8230,8 +8230,8 @@
               "position": "D",
               "gp": 16,
               "goals": 0,
-              "assists": 3,
-              "points": 3,
+              "assists": 4,
+              "points": 4,
               "pim": 8
             },
             {
@@ -8241,8 +8241,8 @@
               "position": "F",
               "gp": 17,
               "goals": 5,
-              "assists": 3,
-              "points": 8,
+              "assists": 4,
+              "points": 9,
               "pim": 2
             },
             {
@@ -8292,8 +8292,8 @@
               "position": "D",
               "gp": 19,
               "goals": 2,
-              "assists": 14,
-              "points": 16,
+              "assists": 15,
+              "points": 17,
               "pim": 16
             },
             {
@@ -8358,8 +8358,8 @@
               "position": "F",
               "gp": 19,
               "goals": 4,
-              "assists": 11,
-              "points": 15,
+              "assists": 10,
+              "points": 14,
               "pim": 4
             },
             {
@@ -8424,8 +8424,8 @@
               "position": "D",
               "gp": 19,
               "goals": 4,
-              "assists": 10,
-              "points": 14,
+              "assists": 11,
+              "points": 15,
               "pim": 12
             },
             {
@@ -8812,8 +8812,8 @@
               "position": "D",
               "gp": 20,
               "goals": 8,
-              "assists": 8,
-              "points": 16,
+              "assists": 9,
+              "points": 17,
               "pim": 20
             },
             {
@@ -9807,8 +9807,8 @@
               "position": "F",
               "gp": 16,
               "goals": 2,
-              "assists": 10,
-              "points": 12,
+              "assists": 11,
+              "points": 13,
               "pim": 6
             },
             {
@@ -9895,8 +9895,8 @@
               "position": "",
               "gp": 16,
               "goals": 2,
-              "assists": 7,
-              "points": 9,
+              "assists": 8,
+              "points": 10,
               "pim": 20
             },
             {
@@ -9906,8 +9906,8 @@
               "position": "F",
               "gp": 16,
               "goals": 3,
-              "assists": 7,
-              "points": 10,
+              "assists": 8,
+              "points": 11,
               "pim": 32
             },
             {
@@ -9928,8 +9928,8 @@
               "position": "F",
               "gp": 16,
               "goals": 1,
-              "assists": 11,
-              "points": 12,
+              "assists": 12,
+              "points": 13,
               "pim": 0
             },
             {
@@ -10111,8 +10111,8 @@
               "position": "F",
               "gp": 20,
               "goals": 3,
-              "assists": 10,
-              "points": 13,
+              "assists": 11,
+              "points": 14,
               "pim": 8
             },
             {
@@ -10452,6 +10452,17 @@
           "name": "Calgary Stallions",
           "gp": 20,
           "players": [
+            {
+              "id": 5438677,
+              "number": "",
+              "name": "Colton Loria",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
             {
               "id": 5076946,
               "number": "",
@@ -11078,8 +11089,8 @@
               "position": "",
               "gp": 2,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
+              "assists": 1,
+              "points": 1,
               "pim": 0
             },
             {
@@ -11176,9 +11187,9 @@
               "name": "Yutah Noble",
               "position": "D",
               "gp": 21,
-              "goals": 2,
+              "goals": 1,
               "assists": 9,
-              "points": 11,
+              "points": 10,
               "pim": 12
             },
             {
@@ -11198,8 +11209,8 @@
               "name": "Matthew Boekelder",
               "position": "F",
               "gp": 21,
-              "goals": 8,
-              "assists": 9,
+              "goals": 9,
+              "assists": 8,
               "points": 17,
               "pim": 4
             },
@@ -11221,8 +11232,8 @@
               "position": "F",
               "gp": 21,
               "goals": 14,
-              "assists": 18,
-              "points": 32,
+              "assists": 19,
+              "points": 33,
               "pim": 12
             },
             {
@@ -11961,8 +11972,8 @@
               "position": "",
               "gp": 19,
               "goals": 5,
-              "assists": 9,
-              "points": 14,
+              "assists": 11,
+              "points": 16,
               "pim": 23
             },
             {
@@ -11972,8 +11983,8 @@
               "position": "",
               "gp": 20,
               "goals": 6,
-              "assists": 15,
-              "points": 21,
+              "assists": 16,
+              "points": 22,
               "pim": 24
             },
             {
@@ -12049,8 +12060,8 @@
               "position": "",
               "gp": 10,
               "goals": 1,
-              "assists": 0,
-              "points": 1,
+              "assists": 1,
+              "points": 2,
               "pim": 10
             },
             {
@@ -12459,8 +12470,8 @@
               "position": "",
               "gp": 5,
               "goals": 0,
-              "assists": 3,
-              "points": 3,
+              "assists": 4,
+              "points": 4,
               "pim": 2
             },
             {
@@ -12470,8 +12481,8 @@
               "position": "",
               "gp": 4,
               "goals": 0,
-              "assists": 1,
-              "points": 1,
+              "assists": 0,
+              "points": 0,
               "pim": 12
             },
             {
@@ -12525,8 +12536,8 @@
               "position": "D",
               "gp": 15,
               "goals": 1,
-              "assists": 4,
-              "points": 5,
+              "assists": 5,
+              "points": 6,
               "pim": 38
             },
             {
@@ -12602,8 +12613,8 @@
               "position": "F",
               "gp": 18,
               "goals": 8,
-              "assists": 16,
-              "points": 24,
+              "assists": 18,
+              "points": 26,
               "pim": 6
             },
             {
@@ -12690,8 +12701,8 @@
               "position": "",
               "gp": 19,
               "goals": 9,
-              "assists": 20,
-              "points": 29,
+              "assists": 19,
+              "points": 28,
               "pim": 6
             },
             {
@@ -12712,8 +12723,8 @@
               "position": "F",
               "gp": 20,
               "goals": 8,
-              "assists": 10,
-              "points": 18,
+              "assists": 9,
+              "points": 17,
               "pim": 16
             },
             {
@@ -12723,8 +12734,8 @@
               "position": "",
               "gp": 19,
               "goals": 5,
-              "assists": 12,
-              "points": 17,
+              "assists": 14,
+              "points": 19,
               "pim": 33
             },
             {
@@ -14019,8 +14030,8 @@
               "position": "D",
               "gp": 11,
               "goals": 0,
-              "assists": 1,
-              "points": 1,
+              "assists": 0,
+              "points": 0,
               "pim": 4
             },
             {
@@ -14206,8 +14217,8 @@
               "position": "F",
               "gp": 20,
               "goals": 3,
-              "assists": 9,
-              "points": 12,
+              "assists": 10,
+              "points": 13,
               "pim": 54
             },
             {
@@ -15854,8 +15865,8 @@
               "position": "D",
               "gp": 17,
               "goals": 2,
-              "assists": 7,
-              "points": 9,
+              "assists": 9,
+              "points": 11,
               "pim": 10
             },
             {
