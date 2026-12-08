@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:50:21.630Z",
+  "updatedAt": "2026-12-08T21:25:10.077Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -2046,17 +2046,6 @@
               "assists": 6,
               "points": 10,
               "pim": 16
-            },
-            {
-              "id": 5102050,
-              "number": "39",
-              "name": "Caleb Van Brabant",
-              "position": "F",
-              "gp": 17,
-              "goals": 7,
-              "assists": 8,
-              "points": 15,
-              "pim": 2
             },
             {
               "id": 5076737,
@@ -6389,17 +6378,6 @@
               "pim": 26
             },
             {
-              "id": 5077369,
-              "number": "15",
-              "name": "Peyten Shilton",
-              "position": "F",
-              "gp": 17,
-              "goals": 4,
-              "assists": 6,
-              "points": 10,
-              "pim": 46
-            },
-            {
               "id": 5077044,
               "number": "16",
               "name": "Myles Miskulin (AP)",
@@ -10228,7 +10206,7 @@
             {
               "id": 5077369,
               "number": "15",
-              "name": "Peyten Shilton (AP)",
+              "name": "Peyten Shilton (AP) (Inactive)",
               "position": "F",
               "gp": 2,
               "goals": 0,
@@ -10572,17 +10550,6 @@
               "assists": 1,
               "points": 1,
               "pim": 2
-            },
-            {
-              "id": 5212853,
-              "number": "3",
-              "name": "Tony Onespot",
-              "position": "",
-              "gp": 17,
-              "goals": 0,
-              "assists": 1,
-              "points": 1,
-              "pim": 22
             },
             {
               "id": 5076856,
@@ -11050,6 +11017,17 @@
           "gp": 21,
           "players": [
             {
+              "id": 5439848,
+              "number": "",
+              "name": "Colton Hay",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5339624,
               "number": "",
               "name": "Jamel Abougoush",
@@ -11064,6 +11042,17 @@
               "id": 5339564,
               "number": "",
               "name": "Jaxson Bartsch",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5439886,
+              "number": "",
+              "name": "Kohen Hartmann",
               "position": "",
               "gp": 0,
               "goals": 0,
@@ -11091,6 +11080,17 @@
               "goals": 0,
               "assists": 1,
               "points": 1,
+              "pim": 0
+            },
+            {
+              "id": 5438985,
+              "number": "",
+              "name": "Oliver Luttrell",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
               "pim": 0
             },
             {
@@ -11549,6 +11549,17 @@
               "goals": 0,
               "assists": 1,
               "points": 1,
+              "pim": 0
+            },
+            {
+              "id": 5435970,
+              "number": "",
+              "name": "Seth Wright (AP)",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
               "pim": 0
             },
             {
@@ -12479,10 +12490,10 @@
               "number": "",
               "name": "Preston Penno",
               "position": "",
-              "gp": 4,
+              "gp": 5,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
+              "assists": 1,
+              "points": 1,
               "pim": 12
             },
             {
@@ -12574,17 +12585,6 @@
               "pim": 12
             },
             {
-              "id": 5108217,
-              "number": "10",
-              "name": "Sevak Gill",
-              "position": "F",
-              "gp": 20,
-              "goals": 11,
-              "assists": 14,
-              "points": 25,
-              "pim": 16
-            },
-            {
               "id": 5077010,
               "number": "12",
               "name": "Dominic Hall (AP)",
@@ -12648,17 +12648,6 @@
               "goals": 0,
               "assists": 1,
               "points": 1,
-              "pim": 0
-            },
-            {
-              "id": 5106519,
-              "number": "31",
-              "name": "Colton Bush",
-              "position": "G",
-              "gp": 18,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
               "pim": 0
             },
             {
