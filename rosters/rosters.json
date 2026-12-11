@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:07:33.370Z",
+  "updatedAt": "2026-12-11T02:36:30.055Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -2046,6 +2046,17 @@
               "assists": 6,
               "points": 10,
               "pim": 16
+            },
+            {
+              "id": 5102050,
+              "number": "39",
+              "name": "Caleb Van Brabant",
+              "position": "F",
+              "gp": 17,
+              "goals": 7,
+              "assists": 8,
+              "points": 15,
+              "pim": 2
             },
             {
               "id": 5076737,
@@ -6541,6 +6552,17 @@
               "assists": 7,
               "points": 15,
               "pim": 20
+            },
+            {
+              "id": 5097604,
+              "number": "88",
+              "name": "Cash Briggs (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             }
           ]
         },
@@ -6841,6 +6863,17 @@
               "assists": 2,
               "points": 2,
               "pim": 4
+            },
+            {
+              "id": 5435962,
+              "number": "",
+              "name": "Tyson Tietz (AP)",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             },
             {
               "id": 5077046,
@@ -13157,25 +13190,25 @@
         {
           "id": 400960,
           "name": "MacLachlan College",
-          "gp": 2,
+          "gp": 7,
           "players": [
             {
               "id": 5166780,
               "number": "2",
               "name": "Gabe Bradley",
               "position": "",
-              "gp": 2,
+              "gp": 7,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 10
+              "assists": 1,
+              "points": 1,
+              "pim": 12
             },
             {
               "id": 5166769,
               "number": "4",
               "name": "Ethan Elford",
               "position": "",
-              "gp": 2,
+              "gp": 4,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -13186,43 +13219,43 @@
               "number": "6",
               "name": "Emeric Barker",
               "position": "",
-              "gp": 1,
+              "gp": 4,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
+              "assists": 1,
+              "points": 1,
+              "pim": 2
             },
             {
               "id": 5166782,
               "number": "9",
               "name": "Lukas Gonsalves",
               "position": "",
-              "gp": 2,
+              "gp": 7,
               "goals": 0,
               "assists": 0,
               "points": 0,
-              "pim": 4
+              "pim": 6
             },
             {
               "id": 5169459,
               "number": "11",
               "name": "Cole Alikakos",
               "position": "",
-              "gp": 2,
-              "goals": 0,
-              "assists": 1,
-              "points": 1,
-              "pim": 0
+              "gp": 7,
+              "goals": 1,
+              "assists": 6,
+              "points": 7,
+              "pim": 8
             },
             {
               "id": 5172026,
               "number": "13",
               "name": "Benjamin Lachowiez",
               "position": "F",
-              "gp": 2,
-              "goals": 3,
-              "assists": 0,
-              "points": 3,
+              "gp": 7,
+              "goals": 6,
+              "assists": 4,
+              "points": 10,
               "pim": 0
             },
             {
@@ -13230,18 +13263,18 @@
               "number": "14",
               "name": "Eric Sauve",
               "position": "",
-              "gp": 2,
-              "goals": 0,
-              "assists": 1,
-              "points": 1,
-              "pim": 26
+              "gp": 6,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "pim": 36
             },
             {
               "id": 5166767,
               "number": "16",
               "name": "Ethan Loncaric",
               "position": "",
-              "gp": 2,
+              "gp": 4,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -13252,11 +13285,11 @@
               "number": "19",
               "name": "Alex Chappel",
               "position": "",
-              "gp": 2,
+              "gp": 7,
               "goals": 2,
-              "assists": 1,
-              "points": 3,
-              "pim": 2
+              "assists": 4,
+              "points": 6,
+              "pim": 4
             },
             {
               "id": 5166778,
@@ -13274,29 +13307,29 @@
               "number": "26",
               "name": "Reid McDonald",
               "position": "",
-              "gp": 2,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
+              "gp": 7,
+              "goals": 2,
+              "assists": 1,
+              "points": 3,
+              "pim": 6
             },
             {
               "id": 5166770,
               "number": "27",
               "name": "Christian Astaphan",
               "position": "",
-              "gp": 2,
+              "gp": 7,
               "goals": 0,
               "assists": 0,
               "points": 0,
-              "pim": 0
+              "pim": 4
             },
             {
               "id": 5166763,
               "number": "29",
               "name": "Matteo Caroscio",
               "position": "",
-              "gp": 2,
+              "gp": 7,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -13307,29 +13340,29 @@
               "number": "44",
               "name": "Cameron Hickey",
               "position": "",
-              "gp": 2,
+              "gp": 7,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
+              "assists": 2,
+              "points": 2,
+              "pim": 6
             },
             {
               "id": 5166761,
               "number": "72",
               "name": "Xavier Wren",
               "position": "",
-              "gp": 2,
-              "goals": 1,
-              "assists": 1,
-              "points": 2,
-              "pim": 2
+              "gp": 7,
+              "goals": 5,
+              "assists": 2,
+              "points": 7,
+              "pim": 4
             },
             {
               "id": 5166765,
               "number": "77",
               "name": "Jack Blommesteyn",
               "position": "",
-              "gp": 2,
+              "gp": 7,
               "goals": 0,
               "assists": 0,
               "points": 0,
@@ -13340,55 +13373,55 @@
               "number": "78",
               "name": "Matteo Ranieri",
               "position": "",
-              "gp": 1,
-              "goals": 0,
+              "gp": 6,
+              "goals": 1,
               "assists": 0,
-              "points": 0,
-              "pim": 0
+              "points": 1,
+              "pim": 4
             },
             {
               "id": 5166768,
               "number": "79",
               "name": "Cole Piché",
-              "position": "",
-              "gp": 2,
+              "position": "Goalie",
+              "gp": 7,
               "goals": 0,
               "assists": 2,
               "points": 2,
-              "pim": 0
+              "pim": 2
             },
             {
               "id": 5171177,
               "number": "88",
               "name": "Aj Lee",
               "position": "",
-              "gp": 1,
+              "gp": 4,
               "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
+              "assists": 1,
+              "points": 1,
+              "pim": 4
             },
             {
               "id": 5166766,
               "number": "91",
               "name": "Campbell Schlender",
               "position": "",
-              "gp": 2,
-              "goals": 0,
+              "gp": 5,
+              "goals": 2,
               "assists": 1,
-              "points": 1,
-              "pim": 0
+              "points": 3,
+              "pim": 9
             },
             {
               "id": 5166760,
               "number": "98",
               "name": "Mark Luciani",
               "position": "",
-              "gp": 2,
-              "goals": 2,
-              "assists": 3,
-              "points": 5,
-              "pim": 6
+              "gp": 7,
+              "goals": 8,
+              "assists": 9,
+              "points": 17,
+              "pim": 14
             }
           ]
         },
@@ -15492,6 +15525,28 @@
               "id": 5442088,
               "number": "",
               "name": "Aidan Scherr-Tefft",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5442933,
+              "number": "",
+              "name": "Liam Leithman",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5443017,
+              "number": "",
+              "name": "Luca Sorenti",
               "position": "",
               "gp": 0,
               "goals": 0,
