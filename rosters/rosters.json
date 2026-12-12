@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:36:30.055Z",
+  "updatedAt": "2026-12-12T02:27:59.066Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -10028,17 +10028,6 @@
               "pim": 0
             },
             {
-              "id": 5422130,
-              "number": "",
-              "name": "Peyton Felzmann",
-              "position": "",
-              "gp": 3,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
-            },
-            {
               "id": 5286192,
               "number": "",
               "name": "Braydan Kopec (AP)",
@@ -10362,6 +10351,17 @@
               "number": "29",
               "name": "Lucas Lokanc (AP)",
               "position": "G",
+              "gp": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5422130,
+              "number": "31",
+              "name": "Peyton Felzmann",
+              "position": "",
               "gp": 3,
               "goals": 0,
               "assists": 0,
@@ -13098,6 +13098,17 @@
               "pim": 0
             },
             {
+              "id": 5442368,
+              "number": "22",
+              "name": "Ivan Latyshev",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5076908,
               "number": "22",
               "name": "Brenton Eberle (AP)",
@@ -13118,17 +13129,6 @@
               "assists": 0,
               "points": 1,
               "pim": 28
-            },
-            {
-              "id": 5442368,
-              "number": "25",
-              "name": "Ivan Latyshev",
-              "position": "",
-              "gp": 0,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
             },
             {
               "id": 5076930,
@@ -13326,9 +13326,9 @@
             },
             {
               "id": 5166763,
-              "number": "29",
+              "number": "42",
               "name": "Matteo Caroscio",
-              "position": "",
+              "position": "Goalie",
               "gp": 7,
               "goals": 0,
               "assists": 0,
