@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:27:59.066Z",
+  "updatedAt": "2026-12-13T01:10:12.411Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -9396,6 +9396,17 @@
               "pim": 64
             },
             {
+              "id": 5076803,
+              "number": "95",
+              "name": "Marcus Smith (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5076723,
               "number": "96",
               "name": "Mason Smith (AP)",
@@ -10594,6 +10605,17 @@
               "assists": 1,
               "points": 1,
               "pim": 2
+            },
+            {
+              "id": 5136796,
+              "number": "2",
+              "name": "Porter Barrington (AP)",
+              "position": "F",
+              "gp": 8,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             },
             {
               "id": 5076856,
