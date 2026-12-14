@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:10:12.411Z",
+  "updatedAt": "2026-12-14T00:50:54.421Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -6345,6 +6345,17 @@
               "pim": 34
             },
             {
+              "id": 5101238,
+              "number": "8",
+              "name": "Drayden Neyando (AP)",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5077256,
               "number": "9",
               "name": "Matias Hardy",
@@ -6510,6 +6521,17 @@
               "pim": 4
             },
             {
+              "id": 5076753,
+              "number": "42",
+              "name": "Skyler Darago (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5076756,
               "number": "44",
               "name": "Luka Krasilowez",
@@ -6519,6 +6541,17 @@
               "assists": 2,
               "points": 3,
               "pim": 2
+            },
+            {
+              "id": 5076722,
+              "number": "48",
+              "name": "Cashten Knull (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             },
             {
               "id": 5191109,
@@ -6552,6 +6585,17 @@
               "assists": 7,
               "points": 15,
               "pim": 20
+            },
+            {
+              "id": 5162278,
+              "number": "85",
+              "name": "Clark Shute (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             },
             {
               "id": 5097604,
@@ -11215,6 +11259,17 @@
               "pim": 28
             },
             {
+              "id": 5077107,
+              "number": "4",
+              "name": "Caleb McFadyen (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5077258,
               "number": "5",
               "name": "Wyatt Fyfe (AP)",
@@ -11490,6 +11545,17 @@
               "pim": 0
             },
             {
+              "id": 5077163,
+              "number": "28",
+              "name": "Logan Launay (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5077091,
               "number": "29",
               "name": "Bowen Seeley-Stables (AP)",
@@ -11521,6 +11587,17 @@
               "assists": 0,
               "points": 0,
               "pim": 2
+            },
+            {
+              "id": 5076982,
+              "number": "71",
+              "name": "Kaleb Ketch (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             },
             {
               "id": 5077118,
@@ -13120,17 +13197,6 @@
               "pim": 0
             },
             {
-              "id": 5442368,
-              "number": "22",
-              "name": "Ivan Latyshev",
-              "position": "",
-              "gp": 0,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "pim": 0
-            },
-            {
               "id": 5076908,
               "number": "22",
               "name": "Brenton Eberle (AP)",
@@ -13151,6 +13217,17 @@
               "assists": 0,
               "points": 1,
               "pim": 28
+            },
+            {
+              "id": 5442368,
+              "number": "25",
+              "name": "Ivan Latyshev",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             },
             {
               "id": 5076930,
