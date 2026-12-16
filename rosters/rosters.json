@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:50:54.421Z",
+  "updatedAt": "2026-12-16T04:21:56.848Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -2573,9 +2573,9 @@
               "name": "Liam Shoquist",
               "position": "D",
               "gp": 15,
-              "goals": 0,
-              "assists": 2,
-              "points": 2,
+              "goals": 1,
+              "assists": 3,
+              "points": 4,
               "pim": 16
             },
             {
@@ -2585,8 +2585,8 @@
               "position": "F",
               "gp": 15,
               "goals": 6,
-              "assists": 8,
-              "points": 14,
+              "assists": 7,
+              "points": 13,
               "pim": 0
             },
             {
@@ -2716,9 +2716,9 @@
               "name": "Griffin Evans",
               "position": "D",
               "gp": 13,
-              "goals": 2,
+              "goals": 1,
               "assists": 2,
-              "points": 4,
+              "points": 3,
               "pim": 6
             },
             {
@@ -15189,6 +15189,17 @@
               "pim": 30
             },
             {
+              "id": 5077010,
+              "number": "12",
+              "name": "Dominic Hall (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
               "id": 5081508,
               "number": "13",
               "name": "Aariyan Kang",
@@ -15337,6 +15348,39 @@
               "name": "Taegeon Park (AP)",
               "position": "F",
               "gp": 1,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5077412,
+              "number": "67",
+              "name": "Johann Zhao (AP)",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5109128,
+              "number": "92",
+              "name": "Xavier Wellard (AP)",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5077291,
+              "number": "96",
+              "name": "Zachary Smith (AP)",
+              "position": "F",
+              "gp": 0,
               "goals": 0,
               "assists": 0,
               "points": 0,
