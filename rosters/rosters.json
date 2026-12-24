@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:43:25.447Z",
+  "updatedAt": "2026-12-24T16:24:40.476Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -15148,7 +15148,7 @@
               "id": 5077470,
               "number": "10",
               "name": "Maximilian Köppel",
-              "position": "D",
+              "position": "F",
               "gp": 11,
               "goals": 5,
               "assists": 3,
@@ -15374,6 +15374,277 @@
               "assists": 0,
               "points": 0,
               "pim": 2
+            }
+          ]
+        },
+        {
+          "id": 427037,
+          "name": "Surrey Eagles Hockey Academy",
+          "gp": 0,
+          "players": [
+            {
+              "id": 5460663,
+              "number": "",
+              "name": "Jacob Heinonen",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460640,
+              "number": "2",
+              "name": "Nathaniel Hawley",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460641,
+              "number": "3",
+              "name": "Joshan Grewal",
+              "position": "",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460642,
+              "number": "3",
+              "name": "Tanner Halley",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460643,
+              "number": "4",
+              "name": "Noah Cook",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460644,
+              "number": "7",
+              "name": "Graham Wendel",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460645,
+              "number": "8",
+              "name": "Forest Barnes",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460646,
+              "number": "9",
+              "name": "Viraaj Sasan",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460647,
+              "number": "10",
+              "name": "Maximilian Köppel",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460648,
+              "number": "11",
+              "name": "Tyrese Martinez",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460649,
+              "number": "12",
+              "name": "Lucas Hsuan",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460650,
+              "number": "13",
+              "name": "Aariyan Kang",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460651,
+              "number": "14",
+              "name": "Kaden West",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460652,
+              "number": "15",
+              "name": "Jiri Plachy",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460653,
+              "number": "16",
+              "name": "Treyce Pavlic",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460654,
+              "number": "17",
+              "name": "Jake Gagno",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460655,
+              "number": "18",
+              "name": "Dylan Van Spronsen",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460656,
+              "number": "19",
+              "name": "Shay Peters",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460657,
+              "number": "20",
+              "name": "Xavier Sedor-Steer",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460658,
+              "number": "21",
+              "name": "Cody Smethurst",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460659,
+              "number": "22",
+              "name": "Tyber Fox",
+              "position": "D",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460660,
+              "number": "23",
+              "name": "Nicolaas Van Nuland-McDonald",
+              "position": "F",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460661,
+              "number": "29",
+              "name": "Ethan Watson",
+              "position": "G",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5460662,
+              "number": "31",
+              "name": "Lincoln Garnot",
+              "position": "G",
+              "gp": 0,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
             }
           ]
         },
