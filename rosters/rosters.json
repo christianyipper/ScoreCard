@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:24:40.476Z",
+  "updatedAt": "2026-12-28T20:04:14.093Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -8889,8 +8889,8 @@
               "position": "D",
               "gp": 14,
               "goals": 4,
-              "assists": 8,
-              "points": 12,
+              "assists": 7,
+              "points": 11,
               "pim": 16
             },
             {
@@ -8966,8 +8966,8 @@
               "position": "D",
               "gp": 21,
               "goals": 2,
-              "assists": 7,
-              "points": 9,
+              "assists": 6,
+              "points": 8,
               "pim": 8
             },
             {
@@ -8977,8 +8977,8 @@
               "position": "F",
               "gp": 20,
               "goals": 0,
-              "assists": 7,
-              "points": 7,
+              "assists": 10,
+              "points": 10,
               "pim": 31
             },
             {
@@ -9043,8 +9043,8 @@
               "position": "F",
               "gp": 21,
               "goals": 10,
-              "assists": 12,
-              "points": 22,
+              "assists": 11,
+              "points": 21,
               "pim": 6
             },
             {
