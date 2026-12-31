@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:03:45.024Z",
+  "updatedAt": "2026-12-31T17:12:57.566Z",
   "seasonId": 14553,
   "divisions": [
     {
@@ -570,6 +570,17 @@
               "name": "Benjamin Radonjic (AP)",
               "position": "",
               "gp": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "pim": 0
+            },
+            {
+              "id": 5464776,
+              "number": "",
+              "name": "Cameron McAdams (AP)",
+              "position": "",
+              "gp": 0,
               "goals": 0,
               "assists": 0,
               "points": 0,
